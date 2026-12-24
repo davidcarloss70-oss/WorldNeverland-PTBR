@@ -8,3 +8,5 @@ Edicoes/
 __pycache__/
 teste_fonte_rascunho.py
 *.wav
+# dump do roteiro original: nunca publicar
+*originais*.json
