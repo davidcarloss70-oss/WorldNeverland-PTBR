@@ -18,6 +18,7 @@ import imagens
 import abertura
 import nomes
 import rotulos
+import dublar
 import mips
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -727,6 +728,8 @@ def compilar():
                 sec[24:24 + len(parte)] = parte
                 out.seek(pos)
                 out.write(corrigir(sec))
+    with SAIDA.open('r+b') as out:
+        print('falas dubladas', dublar.aplicar(out))
     SAIDA.with_suffix('.cue').write_text(
         f'FILE "{SAIDA.name}" BINARY\n  TRACK 01 MODE2/2352\n    INDEX 01 00:00:00\n')
     sobra = sum(b - a for a, b in juntos)

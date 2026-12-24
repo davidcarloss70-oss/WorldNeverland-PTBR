@@ -16,6 +16,7 @@ Tradução de fã, em teste. O jogo é japonês; é preciso ter o seu próprio d
 - O poema que rola na abertura (`Textos/abertura.txt`).
 - Balões de fala e as palavras dos recordes e rankings (abreviadas para caber).
 - Botões do menu inicial (Novo, Seguir, Migrar, Duelo) e os rótulos desenhados das telas de atributos, lutas, família e Guia.
+- Dublagem em português das histórias curtas (35 falas), com as vozes do Windows: textos em `Textos/dublagem`, depois `python Ferramentas/vozes.py` e `compilar.py`. As histórias longas continuam em japonês.
 
 ## Ainda em japonês
 
