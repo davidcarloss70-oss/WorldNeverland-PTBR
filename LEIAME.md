@@ -15,6 +15,7 @@ Tradução de fã, em teste. O jogo é japonês; é preciso ter o seu próprio d
 - As 108 páginas do Guia do reino, inclusive o texto das capturas de tela, o mapa e as duas agendas do ano.
 - O poema que rola na abertura (`Textos/abertura.txt`).
 - Balões de fala e as palavras dos recordes e rankings (abreviadas para caber).
+- Botões do menu inicial (Novo, Seguir, Migrar, Duelo) e os rótulos desenhados das telas de atributos, lutas, família e Guia.
 
 ## Ainda em japonês
 

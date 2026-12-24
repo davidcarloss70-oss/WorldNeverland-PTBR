@@ -143,8 +143,11 @@ def _codificar(planos, q):
     return struct.pack('<4H', palavras, 0x3800, q, 2) + corpo
 
 
-def codificar(rgb, maximo, q0=1):
-    """Codifica com a melhor qualidade que couber em `maximo` bytes."""
+def codificar(rgb, maximo, q0=1, palavras=0xffff):
+    """Codifica com a melhor qualidade que couber em `maximo` bytes e `palavras` de códigos MDEC.
+
+    O jogo reserva a memória pelo tamanho da imagem original: passar dele estraga a borda direita.
+    """
     r, g, b = [rgb[..., i].astype(np.float64) for i in range(3)]
     y = 0.299 * r + 0.587 * g + 0.114 * b
     cb = (b - y) / 1.772
@@ -156,6 +159,6 @@ def codificar(rgb, maximo, q0=1):
     planos = (y - 128, meio(cb), meio(cr))
     for q in range(max(1, q0), 64):
         out = _codificar(planos, q)
-        if len(out) <= maximo:
+        if len(out) <= maximo and struct.unpack_from('<H', out)[0] <= palavras:
             return out, q
     raise ValueError('imagem nao cabe')

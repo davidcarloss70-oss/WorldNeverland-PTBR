@@ -17,6 +17,7 @@ from PIL import Image, ImageDraw, ImageFont
 import imagens
 import abertura
 import nomes
+import rotulos
 import mips
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -709,6 +710,7 @@ def compilar():
     nomes.aplicar(exe, gd, BASE, mapa, BASE + reservar(512))
     print('telas traduzidas', imagens.aplicar(gd))
     abertura.aplicar(gd)
+    rotulos.aplicar(gd)
 
     SAIDA.parent.mkdir(exist_ok=True)
     shutil.copyfile(ROM, SAIDA)

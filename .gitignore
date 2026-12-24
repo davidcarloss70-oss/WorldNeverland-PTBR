@@ -7,3 +7,4 @@ Edicoes/
 *.state
 __pycache__/
 teste_fonte_rascunho.py
+*.wav

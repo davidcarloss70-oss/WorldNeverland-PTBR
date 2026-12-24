@@ -142,13 +142,13 @@ def aplicar(gd, previa=None):
     for pos, itens in specs.items():
         rgb, q, usado = mdec.decodificar(original[pos:pos + 0xa000])
         nova = desenhar(rgb, itens, avisos)
-        limite = (usado + 2047) // 2048 * 2048
-        dados, _ = mdec.codificar(nova, limite, q0=max(1, q - 3))
+        palavras = struct.unpack_from('<H', original, pos)[0]
+        dados, _ = mdec.codificar(nova, usado, q0=max(1, q - 3), palavras=palavras)
         velho = original[pos:pos + usado]
         p = original.find(velho)
         while p >= 0:
-            gd[p:p + limite] = dados.ljust(limite, b'\0')[:len(gd[p:p + limite])]
-            p = original.find(velho, p + limite)
+            gd[p:p + usado] = dados.ljust(usado, b'\0')
+            p = original.find(velho, p + usado)
         if previa is not None:
             previa[pos] = mdec.decodificar(dados)[0]
     for a in avisos:
