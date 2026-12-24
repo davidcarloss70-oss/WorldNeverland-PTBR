@@ -15,6 +15,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 import imagens
+import abertura
 import nomes
 import mips
 
@@ -707,6 +708,7 @@ def compilar():
 
     nomes.aplicar(exe, gd, BASE, mapa, BASE + reservar(512))
     print('telas traduzidas', imagens.aplicar(gd))
+    abertura.aplicar(gd)
 
     SAIDA.parent.mkdir(exist_ok=True)
     shutil.copyfile(ROM, SAIDA)

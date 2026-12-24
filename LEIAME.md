@@ -13,11 +13,12 @@ Tradução de fã, em teste. O jogo é japonês; é preciso ter o seu próprio d
 - Os 2.035 textos do programa do jogo: falas, cerimônias, menus, itens, atributos, lutas e história. Fonte com acentos, largura variável e quebra de linha por palavra.
 - Os nomes dos personagens em letras latinas (1.440 da tabela e os dos moradores iniciais) e o teclado de "Digite o nome" em ABC. O limite do jogo continua sendo de 6 letras, por isso alguns nomes aparecem abreviados.
 - As 108 páginas do Guia do reino, inclusive o texto das capturas de tela, o mapa e as duas agendas do ano.
+- O poema que rola na abertura (`Textos/abertura.txt`).
 - Balões de fala e as palavras dos recordes e rankings (abreviadas para caber).
 
 ## Ainda em japonês
 
-- Poema da abertura e créditos (de propósito).
+- Créditos (de propósito).
 - Detalhes miúdos em algumas capturas de tela dentro do Guia, como plaquinhas de nome.
 
 ## Testado em emulador
