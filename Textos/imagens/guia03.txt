@@ -1,0 +1,55 @@
+# 63 agenda do ano
+@a09000
+16 40 66 17 u f=ece4b4|Agenda
+16 61 58 34 f=d8d0a8|Marcas na|agenda
+32 94 42 14 f=d8d0a8|Hoje
+16 76 58 18 f=d8d0a8|
+260 58 44 13 f=d8d0a8|Luta
+260 77 52 13 f=d8d0a8|Casório
+260 94 52 13 f=d8d0a8|Namoro
+260 112 52 13 f=d8d0a8|Parto
+260 132 52 13 f=d8d0a8|Aniver.
+# 64 família
+@a0e000
+16 39 62 17 u f=ece4b4|Família
+243 106 52 28 c f=d8d0a8|Cônjuge|do PC
+18 121 90 40 f=d8d0a8|Os filhos|aparecem|aqui
+40 164 240 44 f=d8d0a8|O botão O mostra a mãozinha no PC. Escolha um parente com o direcional e aperte O de novo para ver os atributos dele.
+# 65 relações
+@a13000
+16 40 60 17 u f=ece4b4|Relações
+264 41 34 15 f=d8d0a8|Amigo
+13 89 32 13 f=d8d0a8|Amor
+13 126 36 13 f=d8d0a8|Conhec.
+46 167 230 46 f=d8d0a8|Esta tabela mostra apenas o carinho do ponto de vista do PC. Não dá para saber o que os outros pensam de você.
+# 66 sociedade
+@a18000
+16 39 92 30 u|Sociedade|de Orlud
+134 33 34 13 c|Rei
+130 50 40 12 c|Guarda
+112 63 76 22 c|Capitão e|11 guardas
+24 96 80 22 c|Org Pete|(espada)
+120 96 66 22 c|Org Pan|(luta)
+204 96 84 22 c|Org Julius|(magia)
+22 120 82 83 c|Líder|3 vices|(classe A ou +)|Classe B (4)|Classe C (6)|Classe D (6)|Sem classe
+115 120 74 83 c|Líder|3 vices|(A ou +)|Classe B (4)|Classe C (6)|Classe D (6)|Sem classe
+202 120 90 83 c|Líder|3 vices|(classe A ou +)|Classe B (4)|Classe C (6)|Classe D (6)|Sem classe
+# 67 org pete
+@a1d000
+16 40 90 17 u|Org Pete
+16 57 270 108|O nome da Org vem de um dos três heróis, o santo da espada Rosalie So Pete.|A esgrima é o centro de suas artes marciais.|Ela cultiva a planta chiai (parecida com um nabo), dividida em fruto e folhas (rousou). O fruto vai para o mercado, e o rousou vai para a Org Pan, como ração do kai.
+# 68 org pan
+@a22000
+16 40 90 17 u|Org Pan
+16 57 216 136|O nome vem de um dos três heróis, o rei da luta Pan Pannaku.|Para ela, a luta corporal é a maior das artes.|Cria o kai, um animal em forma de gosma (um tipo de gado). O kai dá carne (kaimy) e chifre (motoge).|O kaimy vai para o mercado, e o motoge vai para a Org Julius, onde vira nisshi.
+# 69 org julius
+@a27000
+16 40 100 17 u|Org Julius
+16 57 276 44|O nome vem de um dos três heróis, o mago Geran Wa Julius.|A magia é para ela a suprema forma de lutar.
+16 108 276 72|Usando o motoge vindo da Org Pan, ela retira a casca (koram) e refina o nisshi que fica no centro.|O koram vai para a Org Pete como adubo do chiai.
+# 70 circulação
+@a2c000
+16 40 130 17 u|Para onde vai a produção
+16 57 228 68|Cada Org leva ao mercado o que produz: fruto do chiai, kaimy e nisshi.|Já o rousou, o motoge e o koram vão para as outras Orgs, como matéria-prima, adubo ou ração.
+16 135 212 56|Da liga C para cima, você pode levar cargas às outras Orgs.|Da liga B para cima, pode enviar ao mercado.
+264 144 38 10 c s f=f4f4ec|Dia!

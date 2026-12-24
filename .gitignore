@@ -1,0 +1,9 @@
+# discos do jogo nunca vão para o repositório
+ROM/
+Edicoes/
+*.bin
+*.cue
+*.iso
+*.state
+__pycache__/
+teste_fonte_rascunho.py

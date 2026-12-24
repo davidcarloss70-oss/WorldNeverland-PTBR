@@ -1,0 +1,87 @@
+# mapa do reino
+@c6800
+96 38 46 9 c s b f=eeeac4|Cemitério
+72 54 34 9 c s b f=eeeac4|Termas
+145 60 32 9 c s b f=eeeac4|Templo
+172 67 34 9 c s b f=eeeac4|Palácio
+229 41 66 9 c s b f=eeeac4|Túmulo de Dan
+10 68 42 9 c s b f=eeeac4|Ant. posto
+16 90 45 9 c s b f=eeeac4|Praia Pass
+170 88 45 9 c s b f=eeeac4|Arena Real
+217 78 24 18 c s b f=eeeac4|Org|Pan
+251 85 38 18 c s b f=eeeac4|Org|Julius
+176 104 39 18 c s b f=eeeac4|Mercado|Calpin
+263 110 28 18 c s b f=eeeac4|Org|Pete
+31 126 36 10 c s b f=eeeac4|Miral
+50 148 52 9 c s b f=eeeac4|Zona Pass
+268 148 32 18 c s b f=eeeac4|Arena|Pan
+76 165 49 9 c s b f=eeeac4|Praça Haru
+96 181 58 9 c s b f=eeeac4|Zona Calpin
+128 198 50 9 c s b f=eeeac4|Zona porto
+173 192 49 9 c s b f=eeeac4|Porto Negro
+224 183 28 18 c s b f=eeeac4|Arena|Pete
+253 182 36 18 c s b f=eeeac4|Arena|Julius
+# agenda
+@7cf000
+18 59 84 11 i w|1  Ano Novo
+18 73 84 11 i w|2  Maioridade
+18 87 84 11 i w|3
+18 101 84 11 i w|4
+18 115 84 11 i w|5  Matrícula
+18 129 84 11 i w|6
+18 143 84 11 i w|7
+18 157 84 11 i w|8
+18 171 84 11 i w|9
+18 185 84 11 i w|10  Folga
+115 59 86 11 i w|11
+115 73 86 11 i w|12
+115 87 86 11 i w|13
+115 101 86 11 i w|14
+115 115 86 11 i w|15  Colheita
+115 129 86 11 i w|16
+115 143 86 11 i w|17
+115 157 86 11 i w|18
+115 171 86 11 i w|19
+115 185 86 11 i w|20  Estrelas
+217 59 88 11 i w|21
+217 73 88 11 i w|22
+217 87 88 11 i w|23
+217 101 88 11 i w|24
+217 115 88 11 i w|25  Folga
+217 129 88 11 i w|26
+217 143 88 11 i w|27
+217 157 88 11 i w|28
+217 171 88 11 i w|29
+217 185 88 11 i w|30  Eleger líder
+# agenda
+@7d3800
+18 59 84 11 i w|1  Ano Novo
+18 73 84 11 i w|2  Maioridade
+18 87 84 11 i w|3
+18 101 84 11 i w|4  Abre Copa DD
+18 115 84 11 i w|5  Matrícula
+18 129 84 11 i w|6
+18 143 84 11 i w|7
+18 157 84 11 i w|8
+18 171 84 11 i w|9
+18 185 84 11 i w|10  Folga
+115 59 86 11 i w|11
+115 73 86 11 i w|12
+115 87 86 11 i w|13
+115 101 86 11 i w|14
+115 115 86 11 i w|15  Colheita
+115 129 86 11 i w|16
+115 143 86 11 i w|17
+115 157 86 11 i w|18
+115 171 86 11 i w|19  Final Copa DD
+115 185 86 11 i w|20  Estrelas
+217 59 88 11 i w|21
+217 73 88 11 i w|22
+217 87 88 11 i w|23  Vs. Bagwell
+217 101 88 11 i w|24
+217 115 88 11 i w|25  Folga
+217 129 88 11 i w|26
+217 143 88 11 i w|27
+217 157 88 11 i w|28
+217 171 88 11 i w|29
+217 185 88 11 i w|30  Eleger líder

@@ -1,0 +1,215 @@
+10eb4|Nível Liga A
+10ec8|Nível Liga B
+10edc|Nível Liga C
+10ef0|Nível Liga D
+10f04|Livre
+10f0c|Pais
+10f24|%4Usar este time?%2
+10f44|Sim
+10f4c|Não
+10f54|%4Inscrição%2
+10f64|Inscrito
+10f78|Próxima luta:
+10f90|Começar
+10fa0|Ranking
+10fac|Revanche
+10fb4|Fim
+d150c|%2Agora%4
+d5094|Tarde
+d66f4|%4Desiste%2
+d6700|%4Sem luta%2
+d6d44|Andar, correr
+d6d50|Agir
+d6d5c|Treinar, pegar
+d6d6c|Chamar, ajuda
+d6d8c|Tela de atributos
+d6da8|Dados e caráter
+d6db8|Dados de lutas
+d6dc8|Eventos do ano
+d6dd4|Família
+d6de0|Relações
+d6dec|Sociedade de Olerud
+d6e2c|Caminho dos produtos
+d6e4c|Itens da feira
+d6e98|Ano Novo
+d6ea0|Dia do adulto
+d6eac|Passar o controle
+d6ec8|Colheita: corrida
+d6ee0|Dia da Estrela
+d6ef4|Festa e eleição
+d6f04|Votação
+d6f10|Rank e trabalho
+d6f20|Trabalho: Org Pete
+d6f34|Trabalho: Org Ban
+d6f48|Trabalho: Org Julius
+d6f60|Trabalho rank C
+d6f70|Trabalho rank B
+d6f80|Trabalho do vice
+d6f94|Trabalho do líder
+d6fa4|Treino e níveis
+d6fb8|Treino na Org
+d6fc8|Outros treinos
+d6fdc|Subir nível
+d6ff4|Sobre o treino
+d7004|Cansaço
+d700c|Estresse
+d7018|Como recuperar
+d7028|Curar doença
+d7034|Ranks e ligas
+d7044|Arena
+d704c|Sobre as lutas
+d705c|Tela de luta
+d7068|Tática
+d7074|Dicas de luta
+d70ac|Sobre bilhetes
+d70c0|Sua casa
+d70c8|Depósito e leitor
+d70e0|Tela da casa
+d70ec|Namoro e noivado
+d70f8|Casamento e lar
+d7108|Gravidez e parto
+d7114|Criar filhos
+d711c|Passar o controle
+d7134|Morte e velório
+d7140|Recordes do reino
+d7150|Outros recordes
+d7160|Bilhetes deixados
+d7170|Mudança
+d7178|Duelo
+d720c|Praça Haru
+d7240|Org Pete / Arena
+d7258|Org Ban / Arena
+d726c|Org Julius / Arena
+d7284|Não venço lutas
+d7298|Onde entregar?
+d72b4|Quero ser o maior
+d72c8|Passar ao 2º filho
+d72dc|Ganhar apostando
+d72f4|O Punho de Ban?
+d7308|Curtir a mudança
+d7318|Itens importados
+d7330|Ser popular
+d7344|Entrar na Guarda
+d7358|O que se herda?
+d7370|O que é kai-do-mar?
+d7380|O que é imu solto?
+d7394|Bala Dragão serve?
+d73b0|Não consigo casar
+d73c8|A doença não passa
+d73dc|Não tenho filhos
+d73f0|Não entro no rank
+d7d48|A aposta é %4100%2 pii.
+daddc|...
+dade4|？
+dadf0|Muito prazer
+dadfc|Como vai?
+dae08|O que anda fazendo
+dae10|Você namora_
+dae18|Aceita_
+dae24|, por favor?
+dae30|De nada
+dae44|Ah, tá...
+dae50|Vamos juntos_
+dae5c|treinar
+dae70|Então amanhã
+dae80|no leste da Praça Haru
+dae98|, vamos?
+daea4|Né?
+daeac|Prometeu, hein.
+daebc|Demorei?
+daec8|No Porto Negro_
+daed4|No túmulo de Dan_
+daee4|Na Praia Bass_
+daef0|Na árvore_
+daefc|Nas termas_
+daf08|Onde você mora
+daf18|Qual é seu_
+daf2c|?
+daf34|Uma boa luta
+daf40|, hein!
+daf4c|Estou ocupado
+daf5c|agora...
+daf64|Na próxima luta,
+daf70|força!
+daf7c|Na verdade, gosto de outra pessoa.
+daf9c|: só tenho você
+dafac|? Que insistência
+dafbc|Desculpe
+dafc4|Que mar lindo
+dafd4|Que medo
+dafe4|Que paz
+daff4|Que banho bom
+db000|Correr na praia a dois
+db018|Sair de novo_
+db02c|comigo?
+db03c|Posso pegar sua mão,
+db04c|tá?
+db054|Posso beijar,
+db060|, sempre juntos
+db078|, casar
+db080|Vamos já reservar o templo
+db098|Vamos
+db0a0|Te amo
+db0ac|Vamos ter um filho
+db0bc|, te detesto
+db0c8|A escola é legal
+db0d8|Brinca comigo
+db0e4|Adoro
+db0ec|Detesto
+db0f4|Fique à vontade
+db108|Não,
+db114|não tenho
+db120|Sim,
+db128|tenho
+db130|Segredo
+db138|Valeu
+db140|Muito obrigado
+db14c|, mesmo
+db158|Desculpe,
+db168|não quero
+db174|agora_
+db17c|não posso levar
+db188|Então, vamos começar
+db19c|Estou cansado
+db1ac|Claro!
+db1bc|Gosto de_
+db1c8|outra pessoa
+db1d4|Fica pra outra
+db1e0|Já sou casado
+db1f4|Vou esperar, hein
+db20c|Agora_
+db220|estou num encontro
+db22c|Não
+db234|nada demais
+db23c|Indo pra casa
+db24c|Gosto de outra pessoa
+db264|Acabei de chegar
+db274|Atrasado
+db27c|Sim,
+db284|vamos firmes!
+db294|Não pode ser...
+db2a4|Ah, era isso...
+db2b8|Queria ficar assim
+db2d0|Quero ir embora
+db2e0|: com você tudo bem
+db2ec|É mesmo
+db2f8|Que gostoso
+db304|Bom
+db30c|Vou pensar
+db318|Acho cedo demais
+db328|: feliz com você
+db340|Não sei bem
+db350|Alguém como eu
+db358|, se servir...
+db368|Deixe-me pensar
+db380|É
+db390|Não quero
+db398|Divertido
+db3a0|Que chato
+db3ac|Foi mal
+db3b8|Hoje estou cansado
+db3c8|Assim de repente...
+db3d0|Estou cansado, fica pra outra
+db3ec|Ai, essa criança
+db3fc|Então,
+db408|vou aceitar

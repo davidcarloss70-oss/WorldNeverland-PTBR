@@ -1,0 +1,316 @@
+6348|A seguir, canto azul
+6354|Primeiro, canto vermelho
+6360|:
+636c| Liga
+6374|º
+6378|lutador_
+6380|É a primeira luta do ano.
+6398|Até agora,
+63a4| derrotas.
+63ac| seguidas
+63bc|Fim de luta!
+63d0|Resultado:
+63e0| x_
+63e4|._
+63ec| venceu!
+6400|Empate!
+6460|Liga, luta
+646c| vai começar.
+6480|Que comece a luta!
+6494|A luta já vai começar.
+64d0|%8Diretor%0
+64dc|%8Rei%0
+64e8|%8Sacerdotisa%0
+64f4|%8Sacerdote%0
+650c|%8Mordomo%0
+6518|%8Vice da Org%0
+6528|%8Líder da Org%0
+6538|%8Vice da Guarda%0
+6548|%8Chefe Guarda%0
+6558|%a「
+6560|」
+6580|, %aquer trocar de personagem?%a　　Sim%a　　Não
+65b8|Entrar em qual Org?%a　　　Org Pete%a%a　　　Org Ban%a%a　　　Org Julius
+6614| virou adulto. Você pode jogar com este personagem.
+666c|%4Digite o nome%0
+668c|: luta
+6698|Luta %4１%2
+66a8|Luta %4２%2
+66b8|Golpe mágico supremo
+66cc|Golpe de luta supremo
+66e0|Golpe de espada supremo
+66f4|Magia de 3º nível
+6708|Luta de 3º nível
+671c|Espada de 3º nível
+6730|Magia de 2º nível
+6744|Luta de 2º nível
+6758|Espada de 2º nível
+676c|Magia básica
+677c|Luta básica
+678c|Espada básica
+679c|Magia especial aprendida
+67b0|Golpe de luta aprendido
+67c8|Golpe de espada aprendido
+67dc|Subir Espírito
+67f8|Subir Vigor
+6810|Subir Agilidade
+6828|Confirmar níveis
+6840|Desfazer tudo
+6858|Aprender golpe
+686c|Subir nível
+6880|Voltar
+6888|Golpes
+6890|Nível
+6898|Espírito
+68a4|Vigor
+68b0|Agilidade
+68bc|Magia
+68c4|Luta
+68cc|Espada
+68d4|%4／%2
+68dc|－－－
+68e4|Ajustes
+68ec|Botões
+68f4|Concluir
+6900|Cancelar
+690c|Confirmar
+6918|Ajuda
+6920|Menu
+692c|Mostrar nomes
+6940|Pegar ou pôr item
+6958|Correr
+6964|Chamar
+6970|Treinar
+6980|Ver, falar, beber, comer
+699c|Ajustes
+69a8|Mudar botões
+69bc|OK%2
+69c4|Voltar%2
+69cc|Estéreo
+69d8|Mono
+69e4|Sim
+69ec|Não
+69f4|Áudio%2
+6a04|Lugares e casa%2
+6a18|%4Mudar ajustes%2
+6a30|Sopro Dragão
+6a40|Cauda Dragão
+6a50|Asa Dragão
+6a64|Equilibrado%2
+6a74|Foco em magia%2
+6a80|Foco em luta%2
+6a90|Foco em espada%2
+6aac|Líder
+6ab0|Vice
+6ab8|Membro
+6abc|Sem rank
+6ad4|？？？？
+6ae0|Atual
+6ae8|？？V
+6af0|？？D
+6af8|Total
+6b08|Tática
+6b10|%4Lutar com esta tática%2
+6b3c|Ataque
+6b44|Defesa
+6b4c|Começar%2
+6b58|Gentil
+6b64|Ativo
+6b6c|Sério
+6b74|Que tipo namoraria?
+6b90|Olhar afiado
+6ba0|Corpo esguio
+6bb4|Corpo forte
+6bc8|Que visual admira?
+6be4|Que cresça só
+6bf8|Deixo à família
+6c08|Dedico-me todo
+6c20|Como criar os filhos?
+6c44|Bebidas
+6c50|Verduras
+6c58|Carne
+6c5c|Comida favorita?
+6c78|Grande virada
+6c84|Ataque ativo
+6c94|Avançar na força
+6ca8|Como gosta de lutar?
+6cc8|Resistência
+6cd0|Rapidez
+6cdc|Concentração
+6ce4|Seu forte no esporte?
+6d00|Vou buscar
+6d14|Espero até anoitecer
+6d28|Vou embora bravo
+6d38|E se o par se atrasar?
+6d58|Puxo conversa
+6d6c|Espero a chance
+6d84|Peço apresentação
+6d94|E pra arranjar um amor?
+6db4|Dou a alguém
+6dc8|Vendo
+6ddc|Coleciono
+6df0|E se achar um item?
+6e0c|Ter filhos
+6e18|Ganhar dinheiro
+6e28|Treinar o corpo
+6e34|Do que você gosta?
+6e4c|Você é homem%aou mulher?%a　Homem%a　Mulher
+6e84|Nome:
+6e90|%aSexo:
+6ea4|%aOrg:
+6eb4|%a%aSe está certo, aperte ○.%aPara refazer,%aaperte ×.
+6efc|%a
+6f18|Perguntas e respostas
+6f28|Galeria do reino
+6f38|Outras diversões
+6f48|Vida
+6f50|Lutas e ligas
+6f60|Descanso
+6f68|Treino
+6f70|Trabalho
+6f78|Eventos
+6f80|Feira e templo
+6f8c|As três Orgs
+6f9c|Atributos
+6fac|Como jogar
+7018|Este ano, luta
+7020|.
+7048|Agora,
+7058|ＤＤ
+7060|Rainha
+7068| Copa, nº
+70e8|Falecido
+70f8|－
+70fc|．
+7100|Campeão
+7108|%4Apostar neste lutador?%2
+7134|Quem carrega itens_
+714c|não pode apostar.
+7164|%4Dinheiro insuficiente%2
+717c|Venda de apostas_
+718c|encerrada.
+719c|º favorito
+71a4|%0Você acertou!%aPrêmio:
+71c8| pii.%aTrocar agora?%a　Sim%a　Não
+71fc|Sim%2
+7204|Não%2
+7210|%4Gravar sua vida no reino?
+7230|Sem Memory Card.
+724c|%4Verifique o slot 1.%2
+726c|O Memory Card_
+7280|não está formatado.
+7298|%4Formatar?%2
+72b0|Formatando
+72bc|No Memory Card_
+72d0|faltam blocos livres.
+72ec|%4São 10 blocos.%2
+7308|%4Já existe um registro.%2
+7324|%4Gravar por cima?%2
+733c|Gravando
+7344|%4Pronto.%2
+7358|%4Falha ao gravar!%2
+7378|%4Falha ao ler!%2
+7398|Carregando
+73a4|Continuar estes dados?
+745c|Canto azul: dragão Bagwell
+7478|Agora, Bagwell contra_
+7494|!
+74a8|Começa a luta contra Bagwell!
+7510|Bagwell venceu!
+7548|%4Não há dados de_
+7564|World Neverland.%2
+7580|%2Slot 1
+7590|%2Slot 2
+75c0|%4Slot_
+75cc|２
+75d0|１
+75d4|: verifique.%2
+75ec|Mudar para outro reino%2
+7604|Receber um morador%2
+761c|%4Ponha no slot 1 os dados
+763c|do reino de destino.%2
+765c|%4Mudar para este reino?%2
+767c|%4Ponha no slot 2 os dados
+76a0|de quem vai se mudar.%2
+76c0|%4Mudar este personagem?%2
+76e4|%4População cheia!%2
+770c|Com ◎, %4pode mudar%2.
+7804|Reino de Olerud
+7814|Os viventes
+784c|Explorador
+7854|Dan
+785c|Casa do viajante
+7868|%4Bilhete deixado%2
+7880|Achou um bilhete!
+78e0|Quer ser rei?%a　Sim%a　Não
+7920|%aSubiu ao trono
+7934|%aPartiu com Shizni...
+794c|Seu amor, %x, partiu
+7968|Sua mãe, %x, partiu
+7980|Seu pai, %x, partiu
+7998|%x morreu...
+79a8|%x casou e saiu de casa
+79b8|Acolheu o órfão %x
+79cc|Ganhou %x
+79d8|Nasceu o filho esperado: %x
+79f4|Dia %x: casou com %y▼
+7a0c|Dia %x: pediu %y▼
+7a24|Dia %x: 1º encontro com %y▼
+7a3c|%x anos: 1ª Copa Rainha!
+7a54|%x anos: entrou na Guarda
+7a74|%x anos: venceu Bagwell
+7a90|%x anos: 1ª Copa DD!!
+7aa8|%x anos: líder %y
+7abc|%x anos: entrou na Liga A
+7ad8|Veio a Olerud: %x
+7af4|Adulto, foi para %x
+7b10|Nascimento
+7b18|Nasceu de %x e %y
+7b30|Recordes do reino
+7b44|anos.
+7b50|Você viveu em Olerud%a
+7b78|, e foi para Shizni...
+7b90|Liga A
+7b9c|Eleito
+7bb0|Entrada
+7bb8|Mais jovem
+7bc0|Copa Rainha Cecilia
+7bd8|Vitória
+7be0|Recorde
+7be8|Luta com Bagwell
+7bf8|Títulos
+7c04| vez
+7c08|Copa Bala Dragão
+7c1c|Recorde
+7c28|Sofridos
+7c30| pts
+7c34|Feitos
+7c54|Talentos
+7c88|Melhor posição
+7cb0|Iniciativa
+7cc4|Trabalhos
+7cd0|Partiu com Shizni...
+7ce4|Org
+7cf8|
+7d28|%0Tchau!
+7d98|%a%aMulher
+7da4|%a%aHomem
+7db0|º dia: nasceu%a
+7de8|Shizni espera que seja uma boa criança.%aCuide bem.
+7e28| foi um presente de Shizni.%aQue bom!
+7e58|Ora, esta criança...
+7e68|, que Shizni abençoe...
+7e90|Bom dia, sou a sacerdotisa do templo.%aGuiada por Shizni, vim ajudar no parto.%aChegou a hora, força!
+7f14|Não foi possível.
+7f28|
+7f2c|, mesmo
+7f38|.
+7f44| V
+7f48|a Bagwell_
+7f58|campeão,
+7f64|Na Copa DD,
+7f78| teve seu velório.%aVamos viver também por quem foi para Shizni...
+7fd8| vai partir.
+7ff0|Todos já se despediram?%aEntão,
+8028| - registro
+803c| fez esta campanha

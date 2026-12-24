@@ -1,0 +1,260 @@
+814|Fazer lutar
+820|Mudar-se
+82c|Continuar
+838|Novo morador
+bcc|A doença sarou
+d80|　Pôr
+d8c|　Pegar%0
+d98|Org da Guarda
+da8|Org Julius
+db8|Org Ban
+dc4|Org Pete
+dd4|Guarda
+ddc|Julius
+de8|Ban
+df0|Pete
+df8|Labareda Solar
+e08|Energia Caos
+e18|Luz Espiritual
+e24|Lâmina Glacial
+e34|Impacto de Ar
+e44|Corte no Vácuo
+e50|Golpe de Fogo
+e60|Soco Bomba
+e70|Racha-Terra
+e7c|Névoa Sagrada
+e8c|Tiro Potente
+e9c|Andorinha
+ea8|Em casa
+eb0|Arena Pete
+ec0|Arena Julius
+ed0|Arena Ban
+edc|Frente à arena
+ee8|Frente à Org
+ef4|Horta Chiai
+f00|Oficina Mototo
+f0c|Pasto Kai
+f18|Porto Negro
+f20|Rua Yano Sul
+f30|Rua Yano Norte
+f40|Feira Calvin
+f50|Minato Sul
+f5c|Rua Minato
+f68|Minato Norte
+f74|Calvin Sul
+f80|Rua Calvin
+f90|Calvin Norte
+f9c|Escola Daniel
+fac|Praça Haru L.
+fb8|Praça Haru O.
+fc4|Praia Bass Sul
+fd0|Via Praia Bass
+fe0|Praia Bass Nor.
+fec|Miral Sul
+ff8|Rua Miral
+1004|Miral Norte
+1010|Praia Bass
+101c|Parque Bass
+1028|Posto antigo
+1030|Ladeira Miral
+103c|Penhasco Miral
+104c|Termas Chico
+1058|Frente às termas
+1060|Túmulo de Dan
+106c|Cemitério Sandy
+107c|Frente ao templo
+1084|Templo Carby
+1094|Arena Real
+10a0|Colina Shizni
+10ac|Horta de Imu
+10b8|Terraço de May
+10c8|Salão do palácio
+10d4|Sala do trono
+1150|Feliz ano novo!
+1160|Feliz Ano Novo!
+1178|Ah, não! Perdi a eleição.
+1194|Perdeu a eleição? Que pena.
+11a8|Fui eleito líder da Org. Prazer.
+11cc|Serei um bom líder da Org!
+11e8|Conto com você, líder da Org.
+1208|Na próxima eu venço!
+1220|Droga, perdi!
+1238|Calma, na próxima você vence.
+1258|Que pena. Não desanime.
+1278|Vou vencer a próxima também!
+128c|Vou manter o ritmo!
+12a4|Que força! Parabéns.
+12bc|Bela luta a de hoje!
+12d8|Tive um bebê!
+12ec|Tive um bebê!
+1300|Soube do bebê. Parabéns!
+1320|Soube do bebê. Parabéns!
+1344|Sua barriga cresceu bem!
+1368|Sua barriga cresceu bem!
+1388|Meu bebê já vai nascer.
+13a0|Meu bebê já vai nascer.
+13bc|Seu bebê já vai nascer, não é?
+13e0|Seu bebê já vai nascer, não é?
+1404|Meu filho vai entrar na escola.
+141c|Meu filho vai entrar na escola.
+1434|Parabéns pela escola do seu filho.
+145c|Meu filho virou adulto.
+1474|Meu filho virou adulto.
+1490|Parabéns, seu filho já é adulto!
+14b8|Virei adulto este ano. Prazer.
+14e0|Força, novato!
+14f8|Tudo certo, novato?
+1514|Bagwell é mesmo forte.
+1530|Bagwell é mesmo forte.
+154c|Normal, era o Bagwell...
+1578|Que pena a luta com Bagwell.
+1594|Venci o Bagwell!
+15ac|Venci o Bagwell!
+15c4|Incrível! Você venceu o Bagwell!
+15e8|Incrível! Você venceu o Bagwell!
+160c|Vou derrubar o Bagwell!
+162c|Vou derrubar o Bagwell!
+1648|Força! Derrube o Bagwell.
+166c|Força! Derrube o Bagwell.
+168c|Vou em busca da Copa DD!
+16ac|Vou em busca da Copa DD!
+16cc|Boa sorte na Copa DD!
+16e0|Boa sorte na Copa DD!
+16f4|Eu me casei!
+1708|Eu me casei!
+171c|Parabéns pelo casamento!
+1730|Meu casamento está chegando.
+1744|Meu casamento está chegando.
+175c|Seu casamento está chegando!
+1770|Seu casamento está chegando!
+1784|Estou indo visitar %b.
+17a4|Estou indo visitar %b.
+17c4|Já foi visitar %b?
+17e4|Quero rezar no Dia da Estrela.
+180c|Quero rezar no Dia da Estrela.
+1838|Você também vai rezar no Dia da Estrela, né?
+1860|Você vai à reza da Estrela, né?
+1880|%d morreu... não acredito.
+18a4|%d morreu... não acredito.
+18c4|Perdemos uma boa pessoa.
+18e0|Tenho luta agora.
+18f0|Tenho luta agora.
+1904|Vai lutar? Boa sorte!
+1920|Boa sorte na luta de hoje!
+1938|Hoje saio com %c!
+194c|Hoje saio com %c!
+1964|Que agitação é essa? Vai namorar?
+1990|Que alegria! Vai a um encontro?
+19b4|Dá pra ser nº 1 só com a Andorinha?
+19dc|Esse ar tenso é bem a cara do Pete.
+1a04|Sabe o ditado? Quem domina a espada sabe tudo.
+1a30|Um dia, a Labareda Solar, né?
+1a50|Aqui o ar é sempre tão seco...
+1a7c|A magia é a arte mais inteligente.
+1a9c|Toma, Energia Caos!... Brincadeira.
+1ac4|Aqui sempre cheira a suor, ai.
+1ae8|Trocar socos é instinto de homem!
+1b08|Quero crescer logo para lutar.
+1b2c|Nas lutas, conheço muita gente.
+1b58|Se conheço os dois, torço pra quem?
+1b84|Quem é mais forte é mais popular.
+1ba0|Só não quero ser o rei do fora!
+1bc0|Não quer saber seu ranking?
+1be8|Tomara que a safra de chiai seja boa!
+1c08|A horta de chiai está tão alinhada!
+1c30|O líder da Org tem que cuidar da horta.
+1c58|Mestre espadachim é chamado Santo da Espada!
+1c80|O 2º líder da Org era Chipper.
+1cac|Pete é o líder dos Três Heróis.
+1cd0|Nissy é amargo, não gosto.
+1cf0|O mototo parece pequeno, mas pesa.
+1d18|Aqui amaciamos o mototo.
+1d40|Nora, Nora, a tagarela Nora!
+1d64|Quem tem olhos de Julius tem muita sorte.
+1d90|O chiai cresce graças ao coram.
+1db4|Adoro kaimy!
+1dc8|Gosto do kai fofinho, sabe?
+1dec|O kai ajuda o povo desde sempre.
+1e14|Será que o kai vira bicho solto, como o imu?
+1e40|Dizem que Ban nunca se casou.
+1e64|Ban é um dos Três Heróis.
+1e80|No ovo ali termina a Via Branca.
+1ea8|Esta loja tem umas coisas curiosas.
+1ed0|Dizem que este porto já foi rico...
+1ef8|Por aqui acham muita coisa perdida.
+1f1c|A loja do Porto Negro é da feira.
+1f44|Do posto ao Porto Negro, pela Praça Haru, é a Via Branca.
+1f74|Vi o Bagwell ali!... Mentira.
+1fa0|Yano é o deus do comércio.
+1fc0|Calvin é quem abriu a feira.
+1fe8|Aqui ninguém brinca comigo. Que chato.
+2014|O pessoal da loja é bem pontual.
+2038|Aqui vendem coisas úteis.
+2058|Cecil e Cecilia são diferentes.
+2078|Não gosto de quem come ramsara.
+20a0|Quem compra um amigo deve ser bem só.
+20cc|Tem que levar o livro à escola.
+20f0|Andando com cocô de imu, ninguém vai te querer.
+211c|Pra que treinar se existe ramsara...
+2148|Cecilia era a esposa de Niven.
+2170|Se for ganhar, quero uma joia Wim.
+2194|Há itens de comer e de carregar.
+21c0|Hã? Calvin é gostoso?
+21e0|No ano novo alguém limpa os itens.
+2210|Queria uma escama de dragão.
+2228|Cecil foi uma antiga rainha.
+224c|A raiz de imu deve ser a melhor.
+2274|Nas ruas passa gente, por isso não há casas.
+22a0|Adulto com dinheiro compra itens. Injusto!
+22cc|Ganhar uma Gota de Cecilia também é bom.
+22f8|O básico é chiai, kaimy e nissy.
+2324|Fazer a marmita é dever dos pais, né?
+234c|No museu há vários recordes. Já viu?
+2378|O diretor não muda nunca.
+2398|Aqui todos sorriem.
+23b8|Não dá um friozinho na barriga?
+23e0|Aqui os namorados se encontram.
+2404|Sabia que é a Escada Devon?
+2430|Podiam marcar encontro no lado oeste também.
+245c|Aquela é a Fonte de Lyle.
+2480|Os ratos da areia vêm brincar às vezes.
+24a0|Descansar na árvore tira o estresse.
+24cc|Aqui é perto do treino, que bom.
+24f4|Já ouviu do verme de areia? Maior que um dragão!
+2524|No deserto de Wim, as mulheres mandam.
+254c|No deserto há um país de mulheres, Wim.
+2578|É verdade que os noram vivem bem ao norte?
+25a4|Depois do posto vira deserto.
+25cc|Por que não liga com Miral Sul?
+25f8|Se Bagwell vier, o país todo brilha!
+2624|Por que não liga com Praia Bass Norte?
+264c|A Copa DD é de 4 em 4 anos por causa do Bagwell.
+267c|Onde há pouca gente nem há bebedouro.
+26a0|A Via Praia Bass é a Via Branca. Aqui é atalho.
+26cc|Se Bagwell lutar a sério, ninguém vence!
+26f8|O lago Miral é lindo.
+2710|Dizem que havia um orfanato por aqui.
+2738|Julius foi achado no lago Miral.
+2760|Ei, achou ovos de kai-do-mar?
+2780|Dá pra namorar e treinar junto. Ótimo!
+27ac|Aqui me dá vontade de correr.
+27d4|No Parque Bass sempre tem alguém. Que bom.
+27fc|Aqui as crianças brincam.
+2818|Criança nem precisa de escola, basta saúde.
+2848|Niven também namorou Cecil aqui.
+2878|Às vezes nascem flores raras aqui.
+289c|Niven descansou nela, daí o nome.
+28c0|Do túmulo de Dan à praia é só descida.
+28ec|À noite aqui dá medo.
+290c|É a subida para o lago, por isso Ladeira Miral.
+2934|A água daqui é a melhor!
+2954|No alto do penhasco fica o lago Miral.
+2978|Dizem que Ban fez disto um campo de treino.
+29a4|Sabe por que a água termal é quente?
+29cc|Se não se lavar, vão te evitar.
+29f0|Namorar nas termas é o melhor, não acha?
+2a20|Nas termas, todos nuzinhos!
+2a44|Descida é ótima depois do banho.
+2a6c|Bem ao fundo fica o túmulo de Dan.
+2a98|Lá longe é o monte Elek.
+2ac4|É assustador, mas dá flores bonitas.

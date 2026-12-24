@@ -1,0 +1,197 @@
+db41c|Não, já vou indo
+db434|Você tem esposa...
+db45c|E eu queria ficar assim...
+db480|Talvez melhor não nos vermos
+db4a4|Vai ser um grande adulto
+db4bc|, juro formar um lar feliz
+db4e8|Entendi
+db4f4|Como se sente?
+db504|Calma, você vai melhorar
+db520|Uhm...
+db52c|Disposto
+db534|Babu
+db53c|Que pena
+db54c|Vamos voltar um dia
+db55c|Ah!
+db564|Lembrei de um compromisso
+db578|O que houve
+db584|assim de repente?
+db58c|Com licença
+db598|Espere um pouco
+db5b0|Ansioso pelo casamento
+db5c4|Logo, logo
+db5d0|Só mais um pouquinho
+db5ec|Quero morar junto logo
+db610|Ainda falta bastante
+db62c|O casamento está marcado
+db644| querido
+db650|Hum, quem vence é
+db660|, mas olha
+db66c|Não me assuste assim
+db688|Hum!
+db690|Tenho compromisso amanhã
+db6a4|Pra que quer saber?
+db6c0|Só curiosidade
+db6d4|Há
+db6dc|, para_
+db6e4|Chegou o casamento
+db6f8|Sim, começa a vida a dois
+db714|Esse_
+db71c|Me dá
+db728|Isto é_
+db730|, então não
+db740|Leve com você
+db754|Ah, não
+db75c|Obedeça o professor
+db774|Não vá muito longe
+db790|Cuide da saúde
+db7a4|Por se preocupar,
+db7b8|treine, hein
+db7c4|Vou me esforçar
+db7d0|?
+db7d8|O que quer ser ao crescer
+db7fc|Vencer Bagwell
+db810|Entrar na Guarda
+db824|Alguém como_
+db830|Então faço isso
+db844|Não estou bem
+db854|Que dia cansativo
+db868|O que faço agora?
+db87c|Preciso treinar
+db894|Que tal ver um amigo?
+db8b0|Trabalhe sem parar
+db8c8|Descanse um pouco
+db8d8|Que tal um passeio?
+db8f8|É saudável, parabéns!
+db918|Acho que vamos ter um bebê
+db93c|Sério!? Que ótimo!!
+db958|Pelo bebê, vou me esforçar
+db980|Não se esforce demais
+db9a0|Quero um menino
+db9b0|Quero uma menina
+db9c0| também
+db9c8|Hoje
+db9d0|é o encontro
+db9dc|Sejam felizes
+db9e8|Quem decide isso sou_
+db9f4|
+db9fc|Vou a um amistoso. _
+dba10|Certo, eu te enfrento
+dba2c|Vamos começar
+dba40|Pegue leve
+dba50|é muito forte
+dba5c|Quero lutar numa de verdade
+dba78|Campo de treino ocupado
+dba90|Fica pra outra vez
+dbaa8|Bem-vindo a Olerud
+dbac4|Líder_
+dbad0|Ainda sei pouco, mas conto com você
+dbb08|Sem pressa: siga os veteranos no treino e no trabalho
+dbb50|Sim, vou me esforçar!
+dbb68|Completei!
+dbb74|Você viu?
+dbb88|Muito bem
+dbb98|Parabéns
+dbba8|Hoje não estou bem, outro dia
+dbbc8|Tá, até mais
+dbbdc|Hum, covarde
+dbbec|Parabéns
+dbbf8|Aceita um presente?
+dbc14|Que alegria
+dbc20|Cuide bem
+dbc38|E há o ovo de kai-do-mar
+dbc54|Eu
+dbc5c|Eu
+dbc64|Você
+dbc68|Você
+dbc70|, né
+dbc74|!
+dbc78|, hein
+dbc88|!
+dbc90|!
+dbc98|!
+dbca4|!
+dbcac|, né
+dbcc0|, né
+dbcd4|, né?
+dbcdc|, não é?
+dbce8|, né
+dbcf0|!
+dbd00|.
+dbd0c|!
+dbd14|!
+dbd1c|Ha ha ha, não é?
+dbd3c|Ho ho, pode elogiar mais
+dbd68|Que alegria
+dbd74|Ah, para com isso
+dbd88|Que vergonha
+dbd98|Não quer ir?
+dbda8|Vamos?
+dbdb4|, que graça
+dbdc4|, que charme
+dbdd4|Vamos
+dbde8|Que lindo
+dbdf0|Você é um charme
+dbe04|Oi
+dbe0c|Ei
+dbe14|O que foi?
+dbe20|O que houve?
+dbe30|E aí
+dbe38|Oii
+dbe40|Fala
+dbe48|Ora
+dbe50|Quer algo?
+dbe5c|Que houve?
+dbe68|Tem um tempinho?
+dbe80|pode falar um pouco?
+dbe98|Isso!
+dbea8|Oba!
+dbeb4|, marido
+dbebc|, esposa
+dbec4|Sim
+dbecc|Sim
+dbed4|Dê
+dbee8|Vou acabar com você!
+dbf0c|Vou te derrotar!
+dbf30|Você é que vai!
+dbf3c|Você é que vai!
+dbf64|Nem ligo!
+dbf78|Tranquilo
+dbf80|É mesmo?
+dbf8c|Ah, é?
+dbf98|É, é mesmo?
+dbfa8|Hã, sério?
+dbfb8|Certo, vamos brincar?
+dbfc8|Sim, vamos brincar
+dbfdc|, um menino
+dbfe8|, uma menina
+dc00c|namorada
+dc014|namorado
+dc01c|Muito bem
+dc028|Mais ou menos
+dc034|Nada bem
+dc040|?
+dc050|?
+dc060|, muito prazer
+dc074|, é meu nome
+dc084|, é meu nome
+dc090|Oi,
+dc098|Ora,
+dc0a8|Nossa,
+dc0b0|Eu sou_
+dc0d8|Força
+dc0e4|Força
+dc10c|Tudo bem
+dc118|Como vai
+dc154|, sim
+dc168|?
+dc170|?
+dc178|Muito prazer
+dc1a8|Prazer
+dc1b4|Prazer
+dc1c0|Prazer
+dc1d8|Não quer?
+dc1e8|Vamos?
+de804|？？
+de80c|, do canto: escolha %4Ataque%2 e %4Defesa%2
+de83c|, do canto: está bom assim?

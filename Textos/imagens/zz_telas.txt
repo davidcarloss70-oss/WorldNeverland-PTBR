@@ -1,0 +1,186 @@
+# Japonês dentro das capturas de tela do Guia
+# tela principal
+@9dd800
+109 108 95 21 f=eef4e4|Bom dia!|É a manhã do dia 3.
+123 50 62 9 s w f=23402a|Praia Pass
+
+# atributos
+@9ff800
+62 133 34 11 s w f=2e4c50|Grana
+143 133 60 11 s w f=2e4c50|Trabalho
+159 111 46 9 s w f=2ab040|Org Pete
+152 121 46 10 s w f=2e4c50|Liga, 5º
+63 151 30 11 s w f=2e4c50|Ativo
+63 162 30 11 s w f=2e4c50|Dedic.
+63 173 30 11 s w f=2e4c50|Gentil
+63 186 30 11 s w f=2e4c50|Feliz
+148 162 40 11 s w f=2e4c50|Punho
+210 151 32 11 s w f=2e4c50|Hoje:
+210 162 32 11 s w f=2e4c50|Hoje:
+148 186 46 11 s w f=2e4c50|Pass Sul
+209 186 54 11 s w f=2e4c50|Niver: 6
+
+# lutas
+@a04000
+120 45 56 11 s w f=1e2a2e|Carby
+64 93 24 9 s w f=2a3c40|Vel.
+64 102 24 9 s w f=2a3c40|Vig.
+64 111 24 9 s w f=2a3c40|Esp.
+63 121 56 10 s w f=c02038|Liga B, 4º
+59 131 61 11 s w f=2e4448|Série: 2 V
+132 98 52 10 s c w f=2a8a48|Este ano
+200 98 54 10 s c w f=2a8a48|Total
+140 110 47 10 s c w f=2e4448|2 V 0 D
+209 110 47 10 s c w f=2e4448|2 V 0 D
+137 121 46 10 s c w f=2a8a48|Série V
+206 121 48 10 s c w f=2a8a48|Série D
+150 132 32 10 s c w f=2e4448|2 vit.
+218 132 34 10 s c w f=2e4448|0 der.
+60 145 34 9 s w f=2e4448|Espada
+132 145 28 9 s w f=2e4448|Luta
+200 145 30 9 s w f=2e4448|Magia
+59 154 62 11 s w f=2e4448|Andorinha
+59 165 62 11 s w f=2e4448|Racha-Terra
+130 154 62 11 s w f=2e4448|Tiro Potente
+
+# agenda
+@a09000
+138 43 48 12 c w f=20261e|Eventos
+75 59 32 9 s w f=2c322c|A. Novo
+75 73 32 9 s w f=2c322c|Adulto
+61 115 32 9 s w f=2c322c|Aulas
+64 185 36 9 s w f=2c322c|Feriado
+153 115 40 9 s w f=2c322c|Colheita
+153 185 40 9 s w f=2c322c|Estrelas
+238 185 44 9 s w f=2c322c|Eleição
+43 115 7 9 s w f=2c322c|º
+43 129 7 9 s w f=2c322c|º
+43 143 7 9 s w f=2c322c|º
+43 157 7 9 s w f=2c322c|º
+43 171 7 9 s w f=2c322c|º
+43 185 7 9 s w f=2c322c|º
+134 59 8 9 s w f=2c322c|º
+134 73 8 9 s w f=2c322c|º
+134 87 8 9 s w f=2c322c|º
+134 101 8 9 s w f=2c322c|º
+134 115 8 9 s w f=2c322c|º
+134 129 8 9 s w f=2c322c|º
+134 143 8 9 s w f=2c322c|º
+134 157 8 9 s w f=2c322c|º
+134 171 8 9 s w f=2c322c|º
+134 185 8 9 s w f=2c322c|º
+227 59 8 9 s w f=2c322c|º
+227 73 8 9 s w f=2c322c|º
+227 87 8 9 s w f=2c322c|º
+227 101 8 9 s w f=2c322c|º
+227 115 8 9 s w f=2c322c|º
+227 129 8 9 s w f=2c322c|º
+227 143 8 9 s w f=2c322c|º
+227 157 8 9 s w f=2c322c|º
+227 171 8 9 s w f=2c322c|º
+227 185 8 9 s w f=2c322c|º
+
+# família
+@a0e000
+114 39 72 13 c w f=305054|Parentes
+48 62 64 11 w f=ec2830|Senes
+84 75 28 13 w f=305054|9 anos
+
+# relações
+@a13000
+89 49 36 9 s w f=305054|Amigos
+39 101 54 9 s w f=305054|Conhecidos
+43 64 32 10 s c w f=d84878|Lucas
+94 64 31 10 s c w f=2c8c50|Chips
+146 64 26 10 s c w f=2c8c50|Goro
+192 64 36 10 s c w f=2c8c50|Tracy
+241 64 36 10 s c w f=2c8c50|Locklr
+46 115 27 10 s c w f=2868c8|Darth
+96 115 27 10 s c w f=2868c8|Mace
+145 115 28 10 s c w f=2868c8|Lime
+193 115 32 10 s c w f=2868c8|Cerise
+248 115 20 10 s c w f=2868c8|Petit
+46 158 26 9 s c w f=2868c8|Mio
+90 158 40 9 s c w f=2868c8|Mitch
+143 158 30 9 s c w f=2868c8|Friend
+191 158 38 9 s c w f=2868c8|Wiggs
+244 158 30 9 s c w f=2868c8|Bruta
+
+# subir nível
+@aab800
+148 53 134 10 c w f=2a2c28|Subir Velocidade
+113 75 46 10 w f=b0203c|Veloc.
+113 115 46 10 w f=2a2c28|Vigor
+150 157 19 10 s w f=2a2c28|
+28 119 62 10 f=d8d0a8|
+38 129 34 9 s c w f=2a2c28|Subir
+38 141 28 11 s c w f=2a2c28|Voltar
+20 205 48 8 i|
+
+# golpes
+@ab0800
+80 49 30 9 s w f=a02838|Mia
+156 69 34 12 c w f=283050|Luta
+132 95 70 10 s w f=d02030|Tiro Potente
+132 107 70 10 s w f=283050|Soco Bomba
+131 119 72 10 s w f=283050|Impacto de Ar
+131 131 72 10 s w f=283050|Energia Caos
+292 65 12 10 i|
+104 165 32 9 s w f=2a2c28|Vel.
+101 176 35 9 i|
+101 176 35 9 n s w|Vig.
+101 187 35 9 s w f=2a2c28|Esp.
+40 101 30 7 f=2a2c28|
+
+# tela da luta
+@add800
+96 169 127 23 f=eef4e4|Omnibus acertou a|Névoa Sagrada!
+186 79 24 8 s w f=2c5038|Wales
+
+# tática
+@ae2800
+103 116 34 9 s w f=305054|Ataque
+172 116 34 9 s w f=305054|Defesa
+104 129 48 11 s w f=305054|Espada
+173 129 48 11 s w f=305054|Espada
+104 142 52 11 s w f=305054|Luta
+173 142 52 11 s w f=305054|Luta
+104 154 48 11 s w f=305054|Magia
+173 154 48 11 s w f=305054|Magia
+105 166 50 11 s w f=305054|Equilíbrio
+173 166 52 11 s w f=305054|Equilíbrio
+112 179 104 11 c s w f=305054|Usar esta tática
+103 193 42 10 s c w f=b82838|Começar
+172 193 24 10 s c w f=305054|OK
+202 193 24 10 s c w f=b82838|Voltar
+
+# em casa
+@b05000
+74 143 36 10 s f=e4ecd8|Lucas
+82 153 40 9 s f=e4ecd8|12 anos
+74 170 32 10 s f=e4ecd8|Senes
+82 179 40 9 s f=e4ecd8|12 anos
+143 141 36 10 s f=e4ecd8|Carter
+154 151 30 8 s f=e4ecd8|2 anos
+144 159 36 9 s f=e4ecd8|Noelle
+166 91 22 7 s w f=803040|
+46 162 14 6 f=e8e0b0|
+46 192 14 6 f=e8e0b0|
+127 43 26 10 i|
+
+# versus
+@b3b800
+232 133 38 8 s c w f=305054|Inscrição
+210 141 39 8 s w f=d83048|Carter
+210 150 39 8 s w f=3088d0|Red
+210 159 39 8 s w f=3088d0|Sigma
+210 167 39 8 s w f=3088d0|Delica
+210 176 39 8 s w f=2ca050|Cosmo
+210 185 39 8 s w f=3088d0|Hamond
+252 141 28 8 s w f=305054|Pan
+252 150 28 8 s w f=305054|Pan
+252 159 28 8 s w f=305054|Julius
+252 167 28 8 s w f=305054|Julius
+252 176 28 8 s w f=305054|Pan
+252 185 28 8 s w f=305054|Pete
+211 201 36 8 s w f=305054|Concluir

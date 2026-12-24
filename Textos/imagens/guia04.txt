@@ -1,0 +1,82 @@
+# 71 mercado
+@a31000
+16 40 86 17 u f=ece4b4|Mercado Calpin
+144 34 56 27 s f=d8d0a8|Venda de|flor de imu
+258 40 58 27 s f=d8d0a8|Saída do|armazém
+6 101 58 27 s f=d8d0a8|Venda de|raiz de imu
+174 91 56 27 s c f=d8d0a8|Entrega no|armazém
+5 172 62 27 s c f=d8d0a8|Venda de|chiai
+136 181 54 27 s f=d8d0a8|Venda de|kaimy
+255 178 58 27 s c f=d8d0a8|Venda de|nisshi
+# 72 itens do mercado
+@a36000
+16 40 160 17 u|Itens à venda no mercado
+40 74 68 14|Fruto chiai
+40 100 68 14|Kaimy
+40 126 68 14|Nisshi
+40 152 68 14|Flor de imu
+40 178 68 14|Raiz de imu
+110 74 52 14|100 Bii
+110 100 52 14|100 Bii
+110 126 52 14|100 Bii
+110 152 52 14|300 Bii
+110 178 52 14|1000 Bii
+162 74 154 25|Mais experiência|de velocidade
+162 100 154 25|Mais experiência|de vigor
+162 126 154 25|Mais experiência|de espírito
+162 152 154 25|Mais de todas as|experiências
+162 178 154 27|Efeito da flor de imu|+ zera o stress
+# 73 porto negro
+@a3b000
+16 40 82 17 u f=ece4b4|Porto Negro
+140 64 82 29 c f=d8d0a8|Loja de|importados
+# 74 templo
+@a40000
+16 40 92 17 u f=ece4b4|Templo Carby
+20 62 112 42 f=d8d0a8|Rezando, você|treina o|espírito.
+189 101 94 42 f=d8d0a8|Aperte O|(ação) aqui|para rezar.
+# 75 cemitério
+@a44800
+16 40 98 17 u f=ece4b4|Cemitério Sandy
+20 103 90 56 f=d8d0a8|Aperte O|(ação) aqui|para se|despedir.
+228 108 30 15 f=d8d0a8|Urna
+110 200 92 13 c f=d8d0a8|No velório
+# 76 colina
+@a49800
+16 39 76 17 u f=ece4b4|Colina Shizuni
+144 36 36 15 c f=d8d0a8|Palácio
+232 42 84 27 s f=d8d0a8|Guichê de|apostas
+16 108 80 27 s f=d8d0a8|Templo Carby|Cemitério
+248 108 62 27 s c f=d8d0a8|Arena|Real
+48 193 66 13 s f=ece4b4|Haru Oeste
+216 193 66 13 s f=ece4b4|Haru Leste
+# 77 ano novo
+@a4e800
+16 40 62 27 u|Ano Novo
+82 42 148 13 s|Dia 1, tarde, nas Orgs
+16 68 204 82|É festejado em cada Org e na Org da Guarda.|Todos os membros devem ir, mas dá para faltar.|Nele sai o novo ranking do ano.
+43 172 46 11 c s f=e8d050|Ei!
+# 78 maioridade
+@a53000
+16 40 76 17 u|Maioridade
+98 42 214 15|Dia 2, tarde, sala de audiências
+16 57 286 44|É feita na sala de audiências do palácio.|Quem fez 6 anos entra nesta cerimônia para uma Org e passa a ser adulto.
+# 79 sucessão
+@a57800
+16 40 150 17 u|Passar o controle
+16 57 250 124|Se você assistir à cerimônia de maioridade do seu filho, pode passar a jogar com ele. O filho vira o personagem do jogador, e o antigo vira um NPC.|Atenção: se você não estiver na sala de audiências na hora da cerimônia, não poderá assumir o filho que se tornou adulto.
+# 80 escola
+@a5c800
+16 40 62 17 u|Matrícula
+82 42 232 15|Dia 5, meio-dia, Escola Daniel
+16 57 290 56|É feita na Escola Daniel.|No reino de Orlud, entra-se na escola com 1 ano de idade. A criança estuda até os 6, quando vira adulta.
+# 81 colheita
+@a61800
+16 40 210 17 u|Colheita: a corrida do chiai
+16 60 290 14|Dia 15, meio-dia, Escola Daniel até a Guarda
+16 80 214 98|Um dia para agradecer à natureza.|As crianças saem da escola, pegam um chiai na Org da Guarda e voltam. Quem termina ganha uma mesada.|É uma festa animada, com pais e guardas torcendo.
+# 82 estrelas
+@a66800
+16 40 210 17 u|Dia das Estrelas: encontros
+16 60 290 14|Dia 20, meio-dia, colina Shizuni
+16 80 294 70|É o dia do eclipse total anual, em que nem de dia fica claro. Virou o dia de os solteiros se conhecerem.|Na colina Shizuni há a festa a partir do meio-dia, e os solteiros puxam conversa uns com os outros.

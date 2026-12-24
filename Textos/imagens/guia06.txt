@@ -1,0 +1,116 @@
+# 95 outros locais de treino
+@aa6800
+16 40 180 17 u|Outros locais de treino
+16 57 250 40|Rezar no templo|   Rezando no templo, você ganha experiência de espírito.
+16 108 250 30|Também dá para treinar na praia de Pass e no penhasco de Miral.
+# 96 subir de nível
+@aab800
+16 40 82 17 u f=ece4b4|Subir nível
+140 39 74 13 s f=d8d0a8|Exper. atual
+228 39 76 13 s f=d8d0a8|Nível atual
+16 62 78 56 s f=d8d0a8|Vá até o|atributo que|quer subir e|aperte o|botão O.
+228 72 80 42 s f=d8d0a8|Experiência|necessária para|o próximo nível.
+16 160 134 46 s f=d8d0a8|Desfaz a subida que|você acabou de fazer|e devolve a|experiência.
+200 159 112 45 s f=d8d0a8|Os atributos que|podem subir|ganham esta marca.
+# 97 golpes especiais
+@ab0800
+16 40 50 17 u f=ece4b4|Golpes
+128 36 98 27 s f=d8d0a8|Esquerda e direita:|tipo de golpe.
+229 48 62 64 s f=d8d0a8|Cima e|baixo:|escolha o|golpe e|aperte O.
+24 58 92 40 s f=d8d0a8|Golpes que você|já tem levam|uma marca.
+38 106 70 28 s f=d8d0a8|Golpes que|pode obter
+20 142 84 28 s f=d8d0a8|Nível exigido|para o golpe
+229 124 80 42 s f=d8d0a8|Experiência|exigida para|o golpe
+24 179 76 13 s f=d8d0a8|Nível atual
+174 193 80 13 s f=d8d0a8|Exper. atual
+# 98 efeito dos itens
+@ab5800
+16 40 130 17 u|Sobre o treino
+16 57 290 30|Os itens vendidos no mercado Calpin aumentam o efeito do treino.
+16 96 290 30|Enquanto o efeito de um item durar, aparece um sinal em volta do personagem.
+72 140 156 14 w f=927038|... efeito de velocidade
+72 166 156 14 w f=927038|... efeito de vigor
+72 192 156 14 w f=927038|... efeito de espírito
+# 99 cansaço
+@aba800
+16 40 60 17 u|Cansaço
+16 57 290 56|Com o cansaço no máximo, você não consegue fazer o que cansa.|Ainda dá para andar, mas não dá para:
+28 122 140 44|- carregar itens|- correr|- treinar
+# 100 stress
+@abf800
+16 40 60 17 u|Stress
+16 57 290 84|Treinando sem parar, o stress vai se acumulando. Quando a barra fica vermelha, você entra em má fase.|Na má fase o treino rende menos e a experiência não sobe como você espera.
+# 101 recuperação
+@ac4800
+16 40 120 17 u|Como se recuperar
+24 58 226 72|- Vá a um bebedouro (nas praças e nas Orgs) e beba água.|   (de frente para ele, botão O)|- Volte para casa e descanse.|   (em casa, só de ficar lá você|    vai se recuperando)
+16 147 290 30|Há outros itens e lugares que também recuperam. Procure por eles.
+# 102 doença
+@ac9800
+16 40 130 17 u|Curar doenças
+16 57 290 74|A doença passa sozinha, mas você melhora mais rápido tomando banho nas termas de Chico.|Lá o cansaço e o stress também se recuperam.|(Quanto mais tempo na água, mais você recupera.)
+# 103 classes e ligas
+@ace800
+16 40 110 17 u|Classes e ligas
+170 45 96 12 s|Líder   Vice
+26 65 160 13|Liga classe A (4 vagas)
+36 79 150 13 s|sobe 1   desce 1
+26 95 160 13|Liga classe B (4 vagas)
+36 109 150 13 s|sobem 2   descem 2
+26 125 160 13|Liga classe C (6 vagas)
+36 139 150 13 s|sobem 2   descem 2
+26 155 160 13|Liga classe D (6 vagas)
+36 169 150 13 s|sobem 3   descem 3
+62 185 80 14|Sem classe
+242 185 68 14|Sem classe
+# 104 arenas
+@ad3800
+16 40 60 17 u|Arenas
+16 57 292 132|O reino tem 4 arenas para os torneios.|Na Arena Real acontecem a Copa DD e a Copa Rainha Cecília; nas arenas Pete, Pan e Julius, as ligas das Orgs.|As datas e os lutadores de cada liga aparecem na placa em frente à arena.|As chaves da Copa DD e da Copa Rainha Cecília, e o perfil dos lutadores, podem ser vistos no guichê de apostas da colina Shizuni.
+# 105 sobre as lutas
+@ad8800
+16 40 110 17 u|Como lutar
+16 59 290 96|Vence quem marcar mais pontos que o adversário dentro do tempo.|Ter nível alto ajuda, claro, mas os golpes que cada um tem também mudam o resultado.|E, antes da luta, você pode montar uma tática de acordo com os níveis e golpes do rival.
+# 106 tela de luta
+@add800
+16 40 72 17 u f=ece4b4|Tela da luta
+92 38 90 26 s f=d8d0a8|Torcida do|lutador da esq.
+201 38 90 26 s f=d8d0a8|Torcida do|lutador da dir.
+20 72 54 42 s f=d8d0a8|Total de|pontos
+230 72 54 42 s f=d8d0a8|Total de|pontos
+136 84 56 13 s c f=d8d0a8|Tempo
+148 132 32 13 s c f=d8d0a8|Juiz
+18 144 74 42 s f=d8d0a8|Pontos do|ataque|atual
+236 177 50 27 s f=d8d0a8|Narração|da luta
+# 107 tática
+@ae2800
+16 40 100 17 u f=ece4b4|Tática de luta
+16 57 270 58 f=d8d0a8|Ataque: escolha em qual arte marcial seus golpes vão se concentrar.|Defesa: escolha contra qual arte marcial você vai concentrar a defesa.
+12 127 84 42 s f=d8d0a8|Equilíbrio usa|todas as artes|por igual.
+# 108 dicas de luta
+@ae7800
+16 40 110 17 u|Dicas de luta
+16 57 290 56|Nem sempre o nível mais alto vence. As relações abaixo influem na luta, então a escolha de golpes e a tática mudam o resultado.
+16 122 200 15|Golpes e defesas
+20 138 190 46|- Contra espada: defesa mágica|- Contra magia: defesa de luta|- Contra luta: defesa de espada
+# 109 copa dd
+@aec800
+16 40 130 17 u|Copa Dragon Drop
+16 58 188 128|A Copa DD (Dragon Drop), a cada 4 anos, é o tradicional torneio nacional do reino.|Disputa quem estiver na liga A naquele ano.|O campeão do torneio que define o melhor do reino ganha o direito de enfrentar o dragão Bagwell, valendo o Dragon Drop.
+186 65 110 26 c|Luta contra o|dragão Bagwell
+260 90 46 26 s|Campeão da Copa DD
+204 118 66 14 c|Copa DD
+188 155 100 14 c|12 da liga A
+# 110 copa rainha cecília
+@af1800
+16 40 160 17 u|Copa Rainha Cecília
+16 57 144 82|É um torneio interno da Guarda, à parte das ligas das Orgs.|O campeão vira o capitão da Guarda no ano seguinte.
+170 55 130 13 c|Capitão da Guarda
+176 81 54 13|Copa
+238 81 54 13|Campeão
+170 106 130 27 c|Torneio Rainha|Cecília
+170 133 130 27 c|Guardas|(12)
+30 182 48 13 s c|Capitão
+62 182 40 13 s c n|
+80 182 30 13 s c|Vice
+112 182 40 13 s c|Guarda

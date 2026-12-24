@@ -1,0 +1,169 @@
+ebe8|「Dan disse chamar-se Satch Dan Winlow...%aUma vez, meu pai em vida me disse seu nome completo: Gregg Dan Niven.%aPor quê? Meu pai também tinha o nome Dan?」
+ecc8|Claro, Bagwell enlouqueceu e o plano de Dan parecia dar certo... mas um golpe da cauda do dragão em fúria o matou antes que gritasse.%a...Seus três capangas viram tudo e sumiram. Ninguém sabe para onde.」
+edd0|「Dizem que primeiro só observou... venceu fácil a Copa DD e ganhou o direito de desafiar Bagwell.%aE cometeu um erro tolo.%aLevou escondido um rato da areia, que os dragões odeiam, sem saber que Bagwell os detesta ainda mais...
+eecc|Dizem que matou 2 dragões antes de chegar a Olerud, mas não é certo.%aDan veio do deserto do oeste com três capangas.%aFoi algum tempo depois de meu pai Niven virar rei e deixar as lutas.」
+ef9c|「Dan era um noram, isso é certo. Correu o mundo espalhando medo, com o ar perigoso de um carisma do mal...%aSua última parada foi Olerud.%aO noram Dan viajava para matar dragões.
+f0a0|「Os noram existiram de fato, com força de luta muito além da humana, igual à dos dragões.%aNo dia a dia sorriam com doçura, mas a mudança na batalha assustava, e por isso se afastaram dos homens...」
+f198|「Diz a lenda: os noram, humanos e não humanos, com um dom de Shizni, filho de deus.%aCom os dragões, foram os protagonistas do selamento de Angelos.%aGuerreiros que, rejeitados, partiram em silêncio.%aQue triste, gente evitar gente...」
+f2a4|「Pela tolice de Dan, estou de cama. Era um noram como eu; como se distorceu assim?%aPreciso de um segundo pacto com Bagwell, para que nunca mais arrasem este país e ele siga em paz,%apois Olerud é a minha casa...」
+f3b0|「Saí da aldeia atrás da verdade do mundo e acho que meus ossos ficam aqui.%aAmanhã é a cerimônia. Eu, caído assim por uma mulher? Que piada, hein?%aBagwell diz que vai fazer algo; o que será que ganho?」
+f4ac|「Não vou mais disputar a Copa DD. O país ainda precisa formar gente. E cansei!%aNão posso deixar Cecil só para sempre; então um dia serei rei?%aHa, o que diria o povo da aldeia?」
+f59c|「Aqui também serei só Niven.%aMinha aldeia virou lenda... já ninguém sabe como era.%aMas gostei deste país, e Bagwell se apegou a mim. Eu ia para Devon...%aBem, vou sossegar.」
+f694|「Saí da aldeia... evitei Karne, passei por Gabamekia e pelos Wim do deserto e cheguei a Olerud.%aHá lugares unidos como este e outros só com gente junta.%aLogo haverá um país enorme como o lendário império Karne.」
+f7a0|「Viajei muito.%aMinha terra ficou longe...%aMinha aldeia, cercada pelo rigor da luta e cheia de bondade. Meus pais, severos e gentis, os amigos...%aMesmo assim parti: queria achar a verdade oculta do mundo...」
+f894|Poderia vir até aqui?
+f8b8|É algo que contei aos reis anteriores...
+f8f0|Há algo que preciso contar a você, que é o rei.
+f928|Ainda há algo importante que preciso contar.
+f964|Fique tranquilo.%aVocê foi escolhido por Shizni.
+f9a4|Quero que você guie o ser chamado homem.%aSei que consegue.
+f9fc|O homem ainda não tem força para caminhar ao futuro distante...%aPara ajudá-lo é que estou aqui.
+fa6c|De agora em diante, como rei, cuide do povo de Olerud.
+fabc|Você parece cansado.%aO povo o recebeu como rei com alegria, e fico aliviado.
+fb2c|Na Colina Shizni, todos esperam o novo rei.%aMostre-se a eles!
+fb8c|Povo de Olerud, vivam bem!%aSejam fortes!%aÉ o ensinamento de Shizni.%a...É tudo.
+fbe4|Força.
+fbf4|Você se sairá bem.
+fc10|...Sim.%aBem se vê por que o%amordomo Lyle o escolheu.%aTem bons olhos.
+fc5c|, guie este país e seu povo com sua força.%aConto com você.
+fca0|, venha aqui.
+fcb4|, faça um belo país, de orgulhar Shizni.%aÉ o que lhe digo.
+fd08|De agora em diante, todos,
+fd1c|!
+fd28|Esse herói, diante de todos, é_
+fd48|Procurei um sucessor e decidi confiar o país a um herói.
+fd9c|Por muito tempo fui rei e lutei por todos, mas estou cansando.%aUm rei velho não serve ao país.
+fe20|Agora, ouçamos as palavras do rei.
+fe54|Agora, a abdicação do rei e a coroação do novo.
+fe9c|Com licença.%aContinue assim.
+fed0|Se então decidir ser rei, peço que aceite.
+ff28|Mas não desisti de você; talvez eu volte a visitá-lo.
+ff9c|Que pena...%aSe não quer, não há o que fazer.
+ffe8|Então vamos já até o rei!
+10014|Oh, obrigado!%aAgora o rei descansará em paz!
+10060|, %aaceita ser rei de Olerud?
+10098|Como rei, não terá mais vida comum, mas quero que rume ao futuro com uma grande missão.
+10114|Vendo você, sem falhas, o escolhemos.
+10148|líder...
+10154|Reuniu toda a informação%ado passado escondida pelo reino,%ae agora
+101a0| vezes...
+101ac|%aVenceu Bagwell
+101c8|%aTotal:
+101d4|, o próprio rei o nomeou.
+10200|E, com a abdicação do rei,
+10220|, desculpe chamá-lo de repente.%aO rei decidiu abdicar.
+10290|Início das aulas
+10298|Abertura da DD
+102a8| treino
+102b0|: indo
+102b8|...
+102c0|: trabalhar
+102d0|Brincando%b
+102dc|Vim ver a abertura%b
+102f8|Sou candidato%b
+10310|Trocar aposta%c%b
+10324|Apostar%c%b
+10338|Torço por %s%b
+1034c|%g de magia%b
+10360|%g de luta%b
+10378|%g de espada%b
+1038c|Rezando%b
+1039c|Escalando%b
+103ac|Correndo na praia%b
+103c4|Pensando no que fazer%b
+103e0|Vou a %s%b
+103ec|%g...
+103fc|Vou pra casa%b
+10408|Vou votar%b
+1041c|Eleição%c%b
+10428|Na posse%b
+10440|Posse na Org da Guarda%c%b
+10464|Na festa da vitória%b
+1047c|Festa%c%b
+10488|Na despedida%b
+104a0|Despedida%c%b
+104ac|Procurando alguém%b
+104c8|Reza na Colina%c%b
+104e8|Torcendo pelas crianças%b
+10500|Corrida de chiai
+10510|Corrida da escola%c%b
+10530|No casamento%b
+10548|Casamento no templo%c%b
+10564|No %f
+10574|No %f%b
+10588|Escola: %f%c%b
+105a0|Vendo %e
+105bc|No dia do adulto%b
+105d8|Dia do adulto%c%b
+105fc|No Ano Novo%b
+10614|Ano Novo: %s%c%b
+10624|Num velório%b
+10638|Velório: %s%c%b
+10648|Ver %s%c%b
+10658|Parabéns: %s%c%b
+1066c|Visitar %s%c%b
+10680|Torcer: %s%c%b
+10690|Vim torcer: %s%b
+106a4|Esperando a luta%b
+106bc|%s: %g%c%b
+106c8|Templo: Espírito %d%c%b
+106e8|Penhasco: Vigor %d%c%b
+10708|Praia: Agilidade %d%c%b
+10724|Comprar %s%c%b
+10740|Esperando %s%b
+10750|Descansando%b
+10768|Nas termas%b
+10780|Mãe
+1078c|Pai
+10798|Fora
+107ac|%4Vaga%2
+107b8|Muito obrigado!
+107cc|Falta dinheiro, hein.
+107e4|Não dá pra levar mais.
+107f8|Esgotado.
+1080c|Bem-vindo!
+10820|Abrindo a loja
+10834|Por hoje fechamos.
+1084c|Só de beber fica forte...
+1086c|O presente certo!
+10888|Vitória certa na luta
+108a4|Chove paquera!
+108b8|Ótimo pra magia longa
+108d4|Bom pra treinar magia
+108ec|Espírito e alívio
+1090c|Ótimo pra luta longa
+1092c|Bom pra treinar luta
+10948|Vigor e alívio
+10964|Ótimo pra espada longa
+10980|Bom pra treinar espada
+10998|Agilidade e alívio
+109b4|Pra criança gentil!
+109d0|Pra criança estudar!
+109ec|A criança adora!
+10a04|Licor que zera o estresse!
+10a24|Beba e alivie o estresse!
+10a64|Porto Negro: Importados
+10a7c|pii
+10a84|Comprar%2
+10a8c|Não%2
+10aa0|: nome dado.
+10ab8|「Espada de Pete」
+10ac8|「Punho de Ban」
+10ad8|「Olho de Julius」
+10aec|Tipo
+10af0|
+10afc|%4◎◎◎◎%2
+10b1c|O
+10b20|K
+10b44|Equilíbrio
+10b50|%2OK
+10bbc|Começa a luta.
+10c10|６
+10c14|５
+10c18|４
+10c1c|３
+10c28|%4Ponha os dados base
+10c64|%4Lutar com estes dados?%2
+10c84|%4Ponha os dados a trocar
+10cc0|%4Trocar por estes dados?%2
+10ea4|Nível Guarda

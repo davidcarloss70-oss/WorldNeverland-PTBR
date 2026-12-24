@@ -1,0 +1,70 @@
+# 127 salão
+@b45800
+16 40 100 17 u|Salão do palácio
+# 128 org da guarda
+@b4a800
+16 40 76 28 u|Org da|Guarda
+16 73 76 24 s|Dia 1:|ano novo
+16 104 78 58 s|Dia 30:|posse da|Guarda (só|quando há|nomeação)
+# 129 colina shizuni
+@b4f800
+16 40 76 17 u|Colina Shizuni
+104 47 196 14 s|Dia 20: Estrelas, encontro de solteiros
+# 130 arena real
+@b54000
+16 40 80 17 u|Arena Real
+16 63 62 72|Copa DD|Copa Rainha|Cecília|Luta contra|Bagwell
+# 131 templo carby
+@b59000
+16 40 70 28 u|Templo|Carby
+16 76 76 30 s|Dias 10 e 25:|casamentos
+# 132 cemitério
+@b5e000
+16 40 100 17 u|Cemitério Sandy
+16 60 80 15|Velórios
+# 133 túmulo de dan
+@b63000
+16 40 92 17 u|Túmulo de Dan
+20 61 86 15 s|Bom para namorar
+# 134 termas
+@b68000
+16 40 82 17 u|Termas Chico
+16 56 130 24 s|Tira cansaço e stress|e cura doenças
+204 138 100 13 s|Bom para namorar
+# 135 posto
+@b6d000
+16 40 80 17 u|Antigo posto
+12 61 84 15 s|Bom para namorar
+152 171 110 17 u|Árvore do descanso
+152 190 130 14 s|A sombra tira o stress
+# 136 praia
+@b72000
+16 40 72 17 u|Praia de Pass
+11 63 82 45 s|Corrida na|areia: treino.|Bom para|namorar.
+# 137 praça haru
+@b76800
+16 40 70 17 u|Praça Haru
+88 47 216 14 s|Haru Leste é o ponto de encontro dos namoros
+# 138 escola
+@b7b800
+16 40 90 17 u|Escola Daniel
+225 80 86 13 s|Dia 5: matrícula
+225 95 86 24 s|Dia 15: corrida|do chiai
+# 139 mercado
+@b80000
+16 40 96 17 u|Mercado Calpin
+10 62 82 58 s|Venda de itens|de treino e|entrega dos|produtos das|Orgs
+# 140 porto negro
+@b85000
+16 40 70 17 u|Porto Negro
+16 59 78 40 s|Importados|Bom para|namorar
+# 141 org pete
+@b8a000
+16 40 90 17 u|Org Pete
+16 61 92 40 s|Dia 1: ano novo|Dia 30: eleição|do líder
+146 182 100 17 u|Arena Pete
+# 142 org pan
+@b8e800
+16 40 82 17 u|Org Pan
+220 114 90 17 u|Arena Pan
+208 165 108 40 s|Dia 1: ano novo|Dia 30: eleição|do líder

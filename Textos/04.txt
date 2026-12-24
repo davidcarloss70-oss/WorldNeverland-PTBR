@@ -1,0 +1,265 @@
+6338|Ｄ
+633c|Ｃ
+6340|Ｂ
+6344|Ａ
+8054|Nunca disputou uma luta
+8078|. Ainda assim,
+8088|em sua vida_
+8094| teve_
+80c8| anos, partiu para Shizni.
+80e8| serviu
+80f4|vice-
+80f8|chefe
+8100| vice da Org
+8108| líder da Org
+8114|e_
+811c|. Era da_
+8130|º lugar_
+8140|no ranking.
+8154|Fora do ranking,
+8160|,
+8164|º ano, nasceu
+8170|...
+817c|: vamos lembrar sua vida.
+819c| partiu com Shizni ao mundo dos deuses. Por fim:
+81e0|soube usar como queria a vida dada pelos deuses?
+8220| deve estar feliz por ver todos aqui.%aA vida é breve: quem nasceu há pouco agora cumpre seu papel.
+8298|, acompanhem sua partida.
+82bc|O velório será hoje cedo.%aPessoal,
+82e4| foi guiado por Shizni até os deuses.
+8318|: seu filho fica adulto.%aNão deixe de ir.
+8348|Hoje é a festa da colheita, mas sem alunos não haverá corrida de chiai.
+838c|º ano.
+83a0|A próxima Copa Bala Dragão será no_
+83bc|A luta com Bagwell vai começar.%aCorra à Arena Real!
+83f8|Logo começa a luta com Bagwell.%aVá à Arena Real.
+8440|Começa o Ano Novo da Guarda.%aCorra à Org da Guarda!
+8478|Logo começa o Ano Novo da Guarda.%aGuardas, à Org da Guarda.
+84cc|Vai começar a consolação da luta com Bagwell.%aÀ sala do trono!
+8508|Logo começa a consolação.%aConvidados, à sala do trono.
+855c|Vai começar a festa da vitória sobre Bagwell.%aÀ sala do trono!
+8598|Logo começa a festa da vitória.%aConvidados, à sala do trono.
+85ec|Vai começar a despedida do campeão.%aCorra à Arena Real!
+8634|Logo é a despedida do campeão.%aConvidados, à Arena Real.
+8694|Vai começar a final da Copa Bala Dragão.%aÀ Arena Real!
+86d8|Logo é a final da Copa Bala Dragão.%aLutadores, à Arena Real.
+8734|Vai começar a abertura da Copa Bala Dragão.%aÀ Arena Real!
+8778|Logo é a abertura da Copa.%aLutadores, à Arena Real.
+87d4|O mordomo vai à sua casa. Volte depressa!
+8804|Vai começar a posse da Guarda.%aCorra à Org!
+8834|Logo é a posse da Guarda.%aMembros, à Org da Guarda.
+8880|Logo começa o Dia da Estrela.%aSolteiros, à Colina Shizni.
+88c8|Logo começa a corrida de chiai.%aA largada é na escola.
+8900|O Ano Novo vai começar.%aVamos à Org!
+8938|Logo começa o Ano Novo.%aCada um à sua Org.
+8978|Hoje seria o início das aulas, mas não há alunos novos.
+89b8|Votação encerrada. O resultado sai em cada Org.%aVá à sua Org.
+8a18|A votação vai até a tarde.
+8a2c| votos
+8a30|Parcial da eleição%a
+8a40|Vote antes do fim da tarde.
+8a64|Na entrada com a moeda da sua Org você pega a moeda de voto. Vote usando o botão de item no candidato.
+8aec|Candidatos de cada Org:%a
+8b10|Começou a votação para líder das Orgs Pete, Ban e Julius.%aVote na sua Org.
+8b7c|A votação vai começar!%aCandidatos, depressa!
+8bac|Logo começa a votação.%aCandidatos, vão à sua Org.
+8c00|Logo começam as aulas.%aVá à escola.
+8c3c| casou! Parabéns!
+8c5c|O casamento vai começar. Vamos ao templo!
+8c84|: o casamento vai começar. Vá ao templo.
+8cb4|Logo_
+8cc0|Hoje seria o dia do adulto, mas não há novos adultos.
+8d00|A cerimônia de adulto vai começar.
+8d20|: o velório já vai começar.%aDê o último adeus no Cemitério Sandy.
+8d6c|Seu velório já vai começar.%aUm último adeus a todos...
+8db0|: a chama da vida se apagou...
+8dd4|Descanse.%aSua vida nesta terra terminou.%aDurma em paz junto aos deuses.
+8e34|: a chama da vida está se apagando.%aVá visitar.
+8e74|A chama da sua vida está se apagando.%aAguarde na cama.
+8ebc|Dê um nome a esta nova vida.
+8eec|: nasceu o bebê.
+8f00|Parabéns!%aForte e saudável:
+8f18|O parto está próximo.%aVolte para casa.
+8f3c|Assim termina a cerimônia de adulto.
+8f5c|Força a todos daqui em diante.%aE aos presentes, orientem-nos com carinho.
+8fd4|「Como novos pilares do reino, vamos trabalhar, treinar sem descanso e crescer a cada dia.」
+9048|Parece que foi ontem que entraram na escola.%aAgora, honrem suas Orgs.
+90c0|Agora, o diretor dirá:
+90dc| recebe
+90ec|, da Org, a técnica básica
+9108|!
+910c|Vamos anunciar a Org de cada novo adulto.
+913c|De hoje em diante, adultos nas Orgs, dediquem-se ao trabalho e ao treino.%aMostrem sua força. Combinado?
+91c4|Os novos adultos chegaram. Comecemos a cerimônia.
+920c|Que Shizni proteja vocês dois.%aCom licença, vou indo.
+926c|...Ora, o que eu disse? Parece que alguém falou por mim. Ho ho ho...
+92d4|...Atenção: só na cerimônia de adulto de um filho%ade 6 anos ou mais se pode passar o controle. Entendido...?
+934c|Todo dia 2 há no palácio a cerimônia de adulto.%aÉ quando os de 6 anos viram adultos. Vá ver!
+93cc|Todo dia 5 é o início das aulas. Se seu filho tiver 1 ano, poderá entrar.
+9420|E... quando tiverem um filho (ai!) e o bebê for nascer, eu venho voando. Fiquem tranquilos.
+9494|Na estante do fundo ficam itens. De frente, o botão de ação abre o menu. Há um presente da Org para vocês.
+9520|Esta é a nova casa de vocês.%aNão esqueçam onde fica.
+9570|: assim termina o casamento.%aQue a felicidade alcance todos os presentes...
+95c8|Com isso,
+95d0|os dois vão agora para o novo lar.%aDespeçam-se com bênçãos!
+9630|Que as bênçãos de Shizni cubram os dois...
+9660|Por fim, demos a bênção de Shizni ao novo casal.
+9698|Muito bem.%aTroquem suas pii.
+96c0|, troquem os votos.
+96e8|Ao novo casal
+96fc|, que venha a felicidade...
+9728|Ó deuses, ó Shizni,%aa este novo casal,
+9750|, celebremos o casamento.
+9770|Estão todos aqui?%aEntão agora,
+97ac|Pessoal,%avamos à escola com alegria!
+97e4|Vocês são o tesouro do reino, crianças.%aBrinquem muito, sonhem e estudem. Certo?
+984c|Trago uma mensagem de parabéns do rei.
+9878|E para virar boas pessoas, conheçam e conversem com muita gente.
+98c4|Estudem muito para serem adultos admiráveis como os líderes aqui presentes.
+9928|Vivam muitas experiências na escola para usá-las quando forem adultos.
+9974|Começa agora o início das aulas deste ano.
+99a0| está definido.
+99b4| foi definido.
+99c4|Houve empate; pela regra,
+99f0|O novo líder:
+9a04| votos%a
+9a0c|,%a votos:
+9a18|Resultado de cada candidato:
+9a38| foi eleito.
+9a4c|, o novo líder é
+9a5c|Pela votação,
+9a6c|, anunciamos o resultado da eleição.
+9a94|Agora,
+9aa0|Está encerrada a votação.
+9ac8|, começa a eleição do líder.
+9ae4|Agora,
+9af0|Serei a testemunha desta Org.
+9b24|: os candidatos são vocês três.%aNão podem sair até o fim da votação.
+9b78|Bom dia.
+9b8c|Então,
+9b98|Cuide bem da mesada que ganhou.
+9bc4|Fim da corrida de chiai.
+9be4|Preparar... já!
+9bf4|Todos prontos?
+9c10|Hoje é a corrida anual de chiai.%aPegue um chiai na Guarda e volte.%aQuem completar ganha mesada!
+9c90|Que Shizni proteja vocês.
+9cbc|Sob este céu, diante dos deuses e de Shizni, rezemos para que toda vida desta terra floresça.
+9d24|Hoje é o Dia da Estrela.
+9d40|Pra subir no ranking é preciso vencer, mas o trabalho também conta.%aNão relaxe no serviço.%aBoa sorte.
+9dd8|Termina aqui o Ano Novo deste ano.
+9df8|Estes 4 à frente vão à Copa DD.%aVamos dar o melhor, torçam por nós!
+9e60|Como disse o líder, este ano o ranking não muda.%aTorçam por nossos representantes na Copa DD.
+9eec|Este é ano de Copa DD.%aO ranking não muda, mas sigam firmes no trabalho e no treino.%aConto com vocês.
+9f7c|Com o novo ranking,%aespero ainda mais treino e trabalho.
+9fd8|.
+9fe4|E o líder deste ano é_
+a000|Por fim, rank A:%a
+a014|Agora, rank B:%a
+a028|Em seguida, rank C:%a
+a03c|Primeiro, rank D:%a
+a050|Vamos ao ranking deste ano.
+a07c|Como foi o ano passado? Já vem o novo ranking; façam deste um bom ano.
+a0fc| abre o Ano Novo. Com a palavra, o líder:
+a134|Feliz Ano Novo a todos.%aAgora a_
+a164|Sirva bem como membro da Guarda.
+a1a0|Explicarei mais na posse de amanhã.%aO rei irá; não se atrase à Org da Guarda.%aAté lá.
+a224|Do ano que vem, viva e trabalhe na Guarda.%aO Guia do reino explica tudo.
+a29c|, vim avisar que você foi escolhido para a Guarda.%aSeus feitos e força merecem.
+a30c| mora de hoje em diante no Terraço de May.
+a33c|E,
+a344|Pessoal,%aboa sorte.
+a364|Termina a posse da Guarda.
+a384|É o dever de um membro.%aBoa sorte.
+a3b8|Bem-vindo à Guarda.%aAprenda com os veteranos e torne-se admirável.
+a404|Uma palavra do chefe da Guarda.
+a42c|É isso. Em caso de dúvida, veja o Guia do reino.
+a478|Não há limites de ação: saia da Colina Shizni e vá à cidade.
+a4c8|Casas vazias no Terraço de May são primeiro dos guardas.
+a514|Há a Copa Rainha Cecilia, torneio entre os guardas; não relaxe no treino.%aSem eleição: o campeão vira chefe.
+a5b0|O trabalho da Guarda é cultivar imu na oficina.
+a5ec|Vou explicar um pouco sobre a Guarda.
+a618|Viva para ser um grande exemplo para o povo.
+a660|Ser da Guarda é uma honra, mas não se descuide.
+a69c|%atem_
+a6b0|%aNível de Espírito
+a6c4|%aNível de Vigor
+a6d8|Nível de Agilidade
+a6f0| anos, no total_
+a6fc|%a
+a704|Apresento os novos membros da Guarda.
+a72c|Começa a posse da Guarda.
+a750|Com licença.
+a768|Vai começar o Ano Novo da Org.%aDepressa!
+a79c|Qualquer dúvida, veja o Guia do reino. Vai ajudar muito.
+a804|Ah, quase esqueci!
+a824|Então, vou guiar você.
+a840|Hoje há festa de Ano Novo em cada Org.%aVocê já é do reino, participe!
+a8a8|Aquele é o mapa do reino.%aNele você vê onde está e onde fica sua casa.
+a910|Só casados têm casa, mas quem se muda é exceção.
+a960|Esta é a sua casa.
+a984|Obrigado.%aVou levá-lo até sua casa.
+a9cc|Antes de recebê-lo no reino, quero fazer umas perguntas.
+aa24|Neste reino, sua vida começa aos 7 anos.
+aa60|Bem, fale-me sobre você.
+aa8c|Termina a abertura. A Copa Bala Dragão começa dia 6.%aTorçam pelos lutadores.
+ab04|Dê tudo de si e conquiste o título de herói.
+ab4c|Fortes de cada Org na Copa Bala Dragão:%asua força e seu modo de viver são o ideal do povo.
+abbc|Estes são os lutadores deste ano.
+abd8|Total:
+abe4|,%a
+abf8|Apresento os lutadores.
+ac10|ª Copa Bala Dragão!
+ac38|Começa a_
+ac44|Termina a Copa Bala Dragão.
+ac6c|A luta com Bagwell é dia 23. Campeão, chegue em plena forma.
+acc0|, pela humanidade, lute bem com Bagwell.%aConto com você.
+acfc|M-muito bem!
+ad10|!!
+ad1c|ª Copa Bala Dragão, o campeão é%a
+ad44|ª Copa Bala Dragão: a final!
+ad6c|Agora, a_
+ad7c|Falta uma vitória para enfrentar Bagwell.%aDê tudo.
+adc8|Apresento os dois finalistas.
+adf4|Há Copa DD, então não há Copa Rainha.%aMas não deixem o trabalho e o treino.
+ae64|Termina o Ano Novo da Guarda.
+ae84|Diferente das outras Orgs, não há ranking, mas nossas lutas devem ser exemplo ao povo!
+af04|Eis o torneio deste ano.
+af2c|Como disse o rei, não se descuidem, e tenham um ano pleno.
+af84|, uma palavra, por favor.
+afa4|Primeiro, o chefe da Guarda,
+afb8|Comecemos o Ano Novo.
+afd4|, boa sorte.
+aff0|Torçam na Arena Real na luta de amanhã contra Bagwell.
+b03c|Termina a despedida.
+b058|, lembre que representa a humanidade e lute sem vergonha.%aConto com você.
+b0a8|Palavras do rei:
+b0bc|.
+b0c8|Apresento quem vai enfrentar Bagwell pelo título de herói.
+b114|Comecemos a despedida.
+b130|ª Copa: o campeão desafia o dragão Bagwell!
+b168|Quero que meça com sua força quanto nós, humanos, treinamos nestes 4 anos.%aConto com você.
+b1c8|: herdeiro da técnica, vai desafiá-lo.
+b1f8|Bagwell, bem-vindo mais uma vez.%aDesta vez,
+b228|Entra Bagwell!!
+b244|E agora...
+b25c|É a primeira vez.
+b268|ª vez contra Bagwell.
+b288| anos.%aDesta vez,
+b294|,
+b29c|,
+b2a4|Antes da luta do campeão da Copa DD com o dragão Bagwell, apresento nosso representante.
+b314|, força na próxima.
+b338|Termina a consolação.%a
+b354|Comecemos a consolação de quem enfrentou Bagwell.
+b388|, continue firme.
+b3ac|Termina a festa da vitória.%a
+b3c8| ganha 10 flores de imu e 5000 pii.
+b410|A quem, infelizmente, não venceu Bagwell,
+b44c| ganha 20 raízes de imu e 10000 pii!
+b494|A quem venceu Bagwell,
+b4b8|, ontem foi uma pena...%aMas sua força está provada pela Copa Bala Dragão.%aTreine mais para vencer da próxima.
+b550|, você venceu Bagwell! Bela luta.%aBagwell deve estar satisfeito.%aDê seu melhor de novo.
+b5cc|Agora, ouçamos o rei.
+b5fc|Desta vez, infelizmente, não venceu Bagwell...
+b640|Desta vez, venceu Bagwell com brilho!!%aParabéns!
+b684|Comecemos a festa de quem enfrentou Bagwell.

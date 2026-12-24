@@ -1,0 +1,85 @@
+# 111 apostas
+@af6800
+16 40 120 17 u|Sobre as apostas
+16 57 290 80|Na Copa Rainha Cecília e na Copa DD, quem acertar o campeão ganha um prêmio.|No guichê da colina Shizuni, até o dia 5, vendem-se apostas nos lutadores.|A final é no dia 19, e a partir do dia 20 os bilhetes premiados podem ser pagos.
+# 112 casa
+@afb800
+16 40 62 17 u|Sua casa
+16 57 292 110|Só de estar em casa, o cansaço e o stress diminuem.|Moram juntos o casal e os filhos solteiros. O filho adulto também vive com os pais até casar.|Em casa acontecem conversas entre o casal e entre pais e filhos, como sobre ter e criar filhos.|No parto e no leito de morte, você fica na cama de casa.
+# 113 armário e diário
+@b00000
+16 40 80 17 u|Armário
+16 57 252 62|O armário é de toda a família que mora junta: você pode usar o que eles guardaram, e eles também podem usar o que você guardou.
+16 130 60 17 u|Diário
+16 147 290 58|O diário registra os "bilhetes antigos" achados pelo reino.|Eles são anotados na hora em que você acha, e depois podem ser relidos quantas vezes quiser.
+# 114 tela da casa
+@b05000
+16 40 76 17 u f=ece4b4|Em casa
+18 60 50 14 f=ece4b4|Diário
+199 40 66 14 f=d8d0a8|Armário
+216 62 96 56 s f=d8d0a8|Para abrir o|armário ou o|diário, chegue|perto e aperte O.
+10 135 26 62 s c f=ece4b4|F|a|m|í|l|i|a
+36 137 30 26 s f=ece4b4|Pai
+36 167 30 26 s f=ece4b4|Mãe
+199 154 34 13 s f=d8d0a8|Filho
+145 170 170 36 s f=d8d0a8|Quem está fora não|aparece em miniatura|na janela da família.
+# 115 namoro
+@b0a000
+16 40 130 17 u|Namoro e noivado
+16 57 264 76|Quando um conhecido vira amigo, você pode chamar para um encontro.|Daí em diante, saiam várias vezes e faça o romance avançar nas conversas do encontro.
+16 124 252 84|Depois peça em casamento; com o sim, vocês vão logo marcar a cerimônia.|No guichê diante do templo, é marcado o dia livre mais próximo, e até lá vocês ficam noivos.
+# 116 casamento
+@b0f000
+16 40 150 17 u|Casamento e casa nova
+16 57 248 112|Os casamentos são no templo Carby, nos dias 10 e 25.|A placa de reservas, diante do templo, mostra as cerimônias marcadas.|Na cerimônia vocês trocam os votos e o dinheiro de cada um.|Depois, a sacerdotisa leva o casal até a casa nova.
+# 117 gravidez
+@b14000
+16 40 130 17 u|Gravidez e parto
+16 57 236 68|O assunto de ter filhos surge nas conversas do casal em casa.|Com a gravidez, meio ano antes do parto aparece um bebê na agenda, na data prevista.
+16 134 234 70|Perto do parto, a grávida fica na cama de casa, e o marido é avisado pela janela do anjo.|Quando o bebê nasce, você pode dar o nome.
+# 118 criação
+@b19000
+16 40 110 17 u|Criar os filhos
+16 57 272 156|O bebê fica na cama até fazer 1 ano. Aí começa a ir à escola.|Lá há aulas de espada, luta e magia, sorteadas a cada dia, e a criança vai juntando experiência aos poucos.|Você também pode mandar na lancheira um item de treino, para o filho aproveitar melhor as aulas.
+# 119 passar o controle
+@b1e000
+16 40 160 17 u|Continuar com o filho
+16 57 276 116|Você pode passar o personagem do jogador para um filho.|Isso é feito quando o filho, com 6 anos, passa pela cerimônia de maioridade.|A partir daí, o filho é o seu personagem.|Repetindo isso, dá para continuar jogando por muitas gerações.
+# 120 morte
+@b23000
+16 40 140 17 u|Fim da vida e velório
+16 57 290 40|Quando a vida chega ao fim, você fica de cama em casa. O sacerdote vem, você é chamado para junto de Shizuni e a sua vida no reino termina.
+16 108 290 56|O velório é no cemitério Sandy, com família, amigos e conhecidos.|São anunciados o histórico de lutas, os títulos e os recordes, relembrando a vida de quem partiu.
+# 121 recordes
+@b28000
+16 40 128 17 u|Recordes do reino
+16 57 290 74|No "Museu Real" da Escola Daniel, você vê os recordes oficiais do reino e o seu registro de família.|Os recordes são as melhores marcas desde que surgiram as 3 Orgs e a Copa DD. Os 5 últimos campeões da Copa DD também estão lá.
+16 147 290 40|No registro de família, dá para voltar até 4 gerações de personagens seus.
+# 122 outros registros
+@b2d000
+16 40 120 17 u|Outros registros
+16 57 290 30|As placas diante das Orgs mostram o ranking de todos os membros e o ranking das fofocas.
+16 96 290 40|Há títulos(?) de popularidade, dinheiro, mais vezes líder, longevidade, rei do trabalho, rei dos pontos perdidos e rei dos foras.
+# 123 bilhetes
+@b32000
+16 40 110 17 u|Bilhetes antigos
+16 57 284 108|O mundo do reino de Orlud tem mais de 4000 anos de história.|E os vestígios dela estão por todo o reino.|Achando os bilhetes espalhados por aí, você vai descobrindo os mistérios e segredos do passado.
+# 124 imigração
+@b36800
+16 40 80 17 u|Mudança
+16 57 290 36|A mudança, escolhida na tela inicial, pode ser feita de duas formas.
+16 96 142 30|* Mudar para outro reino|* Receber um morador
+16 135 296 70|- Para se mudar é preciso ter o save de um reino com vaga na população.|  Os saves marcados com "満" (cheio) no começo|  estão lotados e não aceitam mudança.
+# 125 versus
+@b3b800
+16 40 62 17 u|Versus
+16 57 290 74|É escolhido na tela inicial.|É uma liga de 6 participantes, para 1 a 6 jogadores.|Com menos de 6, os rivais que faltam são sorteados entre os moradores do reino.
+16 137 186 40|Como dá para lutar com gente de outras Orgs, serve também para testar a sua força.
+198 119 112 13|Inscrição
+# 126 sala de audiências
+@b40800
+16 40 62 27 u|Sala de|audiências
+150 161 164 13 s|Dia 2: maioridade
+150 174 164 13 s|*22: envio contra Bagwell
+150 187 164 13 s|*24: festa da vitória
+150 199 164 13 s|* só em ano de Copa DD

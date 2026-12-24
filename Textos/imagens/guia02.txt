@@ -1,0 +1,61 @@
+# 54 tela principal
+@9dd800
+7 39 71 14 u f=ece4b4|Tela principal
+98 39 78 13 f=ece4b4|Data: ano e dia
+258 35 62 13 f=ece4b4|Cansaço
+25 70 48 13 f=d8d0a8|Tempo
+123 66 57 14 c f=d8d0a8|Local atual
+242 68 50 13 f=d8d0a8|Stress
+15 102 86 13 f=d8d0a8|Janela do anjo
+16 154 46 13 f=ece4b4|Exper.
+108 160 52 13 c f=d8d0a8|Vigor
+62 174 52 13 c f=d8d0a8|Veloc.
+147 174 64 13 c f=d8d0a8|Espírito
+242 151 52 26 f=ece4b4|Bii|(dinheiro)
+7 33 172 8|
+# 55 andar e correr
+@9e2800
+16 40 42 17 u|Andar
+58 40 100 15|Direcional
+16 57 270 28|O movimento normal é andar. Só andando você não se cansa.
+16 105 42 17 u|Correr
+58 105 160 15|Direcional + R1
+16 122 270 40|Correndo você treina. Também serve para chegar mais rápido aos lugares, mas cansa.
+# 56 agir
+@9e7800
+16 40 56 17 u|Agir
+78 42 70 15|Botão O
+16 57 190 28|A ação muda conforme o que estiver na frente do personagem.
+28 96 122 13|Se houver um item,
+28 109 122 13|Se houver alguém,
+28 122 122 13|Diante do altar,
+28 135 122 13|Diante de uma placa,
+28 148 122 13|Diante do armário,
+28 161 122 13|No bebedouro,
+164 96 76 13|"Comer item"
+164 109 76 13|"Conversar"
+164 122 76 13|"Rezar"
+164 135 76 13|"Olhar"
+164 148 76 13|"Abrir"
+164 161 76 13|"Beber"
+236 94 52 82|
+24 172 190 10|
+# 57 treinar
+@9ec000
+16 40 56 17 u|Treinar
+72 42 70 15|Botão X
+16 57 290 40|Você pode treinar ali mesmo, como num treino de golpes no ar. Nas áreas de treino, o aparelho à sua frente dá um resultado melhor.
+28 98 270 13|Diante de um item: "Cortar e jogar fora"
+16 130 78 17 u|Pegar/largar
+112 132 70 15|Botão quadrado
+28 150 270 13|Diante de um item: "Pegar item"
+28 163 270 13|Carregando um item: "Largar item"
+# 58 chamar e ajuda
+@9f1000
+16 40 80 17 u|Chamar
+100 42 90 15|Botão triângulo
+16 57 252 52|Você pode chamar um conhecido que esteja no mapa. Ele para por um tempo, e você pode se aproximar para conversar.
+262 38 40 9 c s f=e8d050|Ei!
+16 118 130 17 u|Ajuda rápida
+170 120 70 15|Botão R2
+16 137 290 52|Use quando não souber o que é a coisa à sua frente ou o item que carrega: aparece uma explicação curta. Diante de uma loja, mostra informações do que ela vende.

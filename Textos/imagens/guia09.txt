@@ -1,0 +1,115 @@
+# 143 org julius
+@b93000
+16 40 100 17 u|Org Julius
+16 61 100 40 s|Dia 1: ano novo|Dia 30: eleição|do líder
+146 182 104 17 u|Arena Julius
+# 144 não consigo vencer
+@b97800
+16 40 140 17 u|Não consigo vencer
+16 59 290 15|Por que perco mesmo com nível mais alto:
+16 82 210 62|1. Tática ruim|2. Entrou cansado na luta|3. Pouca gente torcendo por você|4. Não tem golpe eficaz contra o rival
+16 149 290 30|Cada personalidade luta de um jeito, então vale a pena espiar as lutas do adversário.
+# 145 retirada e entrega
+@b9c800
+16 40 200 17 u|Onde retirar e entregar?
+36 154 36 13 s|Saída
+80 154 48 13 s|Entrega
+136 154 98 26 s|Retirada da|liga C
+92 186 98 26 s|Retirada da liga|D para baixo
+208 186 80 26 s|Retirada da|liga B
+# 146 rei do trabalho
+@ba1800
+16 40 180 17 u|Ser o rei do trabalho
+16 57 290 15|Dicas para juntar pontos de trabalho:
+16 83 292 84|- No ciclo pegar, plantar, colher e entregar, encaixe|  bem a hora de beber água, para render mais.|- Aproveite a horta cansada e cultive duas de uma vez.|- Entregue também o que os outros deixarem cair.
+# 147 segundo filho
+@ba6800
+16 40 200 17 u|Quero passar para o caçula
+16 57 286 56|Quando seu filho faz 6 anos e você vai à cerimônia, pode passar o controle. Mas, mesmo presente, você pode não passar.
+16 119 286 30|Ou seja: dá para assistir à cerimônia do mais velho e esperar o filho seguinte.
+# 148 apostas
+@bab800
+16 40 170 17 u|Quero lucrar com apostas
+16 57 256 56|As cotações mudam até o dia 5, o último de vendas. Se quiser apostar na zebra, olhe a cotação final do dia 5 antes de comprar.
+16 122 280 44|E você pode comprar quantos bilhetes quiser, em quantos lutadores quiser. Combinando bem, a chance de acertar aumenta.
+# 149 punho de pan
+@bb0800
+16 40 150 17 u|O que é o Punho de Pan?
+16 58 236 58|Punho de Pan, Olho de Julius e Espada de Pete são três características que fazem ganhar mais experiência de luta, magia e espada, nessa ordem.
+16 122 280 56|Elas são herdadas dos pais, mas a criança pode nascer com uma que os pais não têm, ou sem uma que eles têm.
+# 150 mudança divertida
+@bb5800
+16 40 140 17 u|Brincar com a mudança
+16 58 222 90|1. Viaje no tempo.|  Ex.: mude para o seu reino de 10 anos|  atrás, ou para a juventude dos seus pais.|2. Faça um clone.|  Ex.: leve você mesmo e lute consigo,|  ou mude de sexo e case consigo.
+16 149 214 26|Há muitas outras variações. Invente as suas.
+# 151 importados
+@bba800
+16 40 170 17 u|Itens da loja de importados
+16 57 250 15|Estes são vendidos todos os dias.
+28 70 140 13|Lancheira das crianças
+52 84 68 13|Espada pau
+52 97 68 13|Livro escolar
+52 110 68 13|Lasca estrela
+28 123 140 13|Contra o stress
+52 136 68 13|Chá de imu
+52 149 68 13|Saquê dragão
+122 84 178 13 s|mais atitude, menos gentileza
+122 97 178 13 s|mais dedicação, menos atitude
+122 110 178 13 s|mais gentileza, menos dedicação
+122 136 178 13 s|zera metade do stress
+122 149 178 13 s|zera todo o stress
+16 175 290 27|Há ainda outros itens, que mudam conforme o dia.
+# 152 popularidade
+@bbf000
+16 40 160 17 u|Como ficar popular
+16 57 290 94|A popularidade depende do público nas suas lutas.|Quanto mais gente torcendo por você, mais ela sobe, e vencer faz subir ainda mais.|Quem é popular faz sucesso nos namoros.|A placa diante da Org mostra o ranking atual de popularidade.
+# 153 entrar na guarda
+@bc4000
+16 40 150 17 u|Quero entrar na Guarda
+16 57 236 96|Um novo guarda só é escolhido quando um morre e abre vaga.|O melhor do reino vira candidato, mas os critérios não são divulgados, e não é sempre alguém das ligas de cima.
+# 154 herança
+@bc9000
+16 40 190 17 u|O que os filhos herdam?
+16 57 290 56|Primeiro, o talento em velocidade, vigor e espírito. Quanto maior o talento, menos experiência é preciso para subir de nível.
+16 112 290 42|Também passam dos pais características como o Punho de Pan, a personalidade e a felicidade.
+# 155 kai do mar
+@bce000
+16 40 140 17 u|O que é o kai do mar?
+16 57 290 30|Todo ano, no dia 20, ele vem à praia de Pass para desovar.
+16 96 290 30|Os ovos que ele deixa são um alimento fortificante, bom para a vida longa e para ter filhos.
+34 149 84 13|Ovo de kai
+36 196 76 13 c|Kai do mar
+# 156 imu vadio
+@bd2800
+16 40 150 17 u|O que é o imu vadio?
+16 57 276 44|O filhote de imu que o líder cria para recuperar a horta, se não for recolhido, ganha orelhas em forma de asa e vira um "imu vadio".
+16 109 276 30|O imu vadio sai andando sozinho e vai embora para os lados do antigo posto.
+# 157 dragon drop
+@bd7800
+16 40 190 17 u|Efeitos do Dragon Drop
+16 57 290 30|Aumenta o efeito de todo treino, zera o stress e ainda:
+28 94 250 13|Aumenta o talento.
+28 120 270 30|Por 1 ano: sem cansaço pela idade (rejuvenesce)|                e sucesso nos namoros
+16 160 160 13|Entre outros efeitos.
+170 189 100 13 s c|Campeão DD
+# 158 não consigo casar
+@bdc000
+16 40 140 17 u|Não consigo casar
+16 57 290 44|As relações na tela de atributos são do seu ponto de vista: não dá para saber se o outro também considera você um amor.
+16 109 290 44|Para não perder para os rivais, marque encontros, dê presentes e vá aumentando a intimidade.
+# 159 doença que não passa
+@be1000
+16 40 170 17 u|A doença não passa
+16 57 290 88|A doença passa sozinha.|Nas termas de Chico você melhora mais rápido.|Algumas demoram mais, mas mesmo essas saram se você ficar um bom tempo na água.
+# 160 sem filhos
+@be5800
+16 40 140 17 u|Não tenho filhos
+16 57 290 44|Pais de idade avançada, cansados ou em má forma demoram a engravidar. O melhor é quando o casal está bem.
+16 109 290 30|O "ovo de kai do mar" também ajuda a ter filhos.
+# 161 sem classe
+@bea000
+16 40 170 17 u|Não entro nas classes
+16 57 290 15|Por que você não sobe para a liga D:
+16 83 156 44|1. Há muitos sem classe na sua Org|2. Você não está trabalhando|3. Seu nível é baixo
+16 135 140 13|Entre outros motivos.
+16 161 228 44|A classe é dada pela ordem de "média dos 3 níveis + pontos de trabalho".

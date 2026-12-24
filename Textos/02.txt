@@ -1,0 +1,320 @@
+2af0|Dan era um grandalhão peludo.
+2b20|Sabe qual é o túmulo de Niven?
+2b44|Lugar sagrado: nada de treinar golpes.
+2b6c|Quando alguém morre, Shizni vem buscar.
+2b9c|Sabe quantas sacerdotisas há?
+2bc0|Às vezes a agenda lota e o casamento atrasa.
+2bf0|Proibido treinar dentro do templo.
+2c14|Quem é esse Carby para quem todos rezam?
+2c40|Sempre um lugar sagrado.
+2c58|Aqui eu me sinto mais sério.
+2c80|A luta com Bagwell também é aqui, né?
+2cac|Pra lutar aqui, tem que ser muito forte!
+2cdc|Depois da luta sempre caem itens.
+2d08|Quando crescer quero rezar no Dia da Estrela.
+2d34|É bom aqui, mas lota depois das lutas.
+2d60|Não esqueça de trocar o bilhete premiado.
+2d8c|Siga um imu solto e verá algo!
+2db4|O imu é um bicho curioso.
+2dd4|Ninguém sabe desde quando existe.
+2dfc|Se for escolhido, Lyle vem buscar.
+2e2c|A Copa Rainha Cecilia é mais antiga que a DD.
+2e58|Pra entrar na Guarda, primeiro fique forte.
+2e80|Brinco onde quiser e ninguém briga. Adoro!
+2eac|May é o nome da mãe do rei Carby.
+2ed8|Se eu fosse da Guarda, queria morar aqui.
+2efc|Onde será que o rei mora?
+2f1c|Aqui é o melhor lugar pra conhecer guardas!
+2f44|Este prédio é muito antigo.
+2f6c|Nas cerimônias daqui vão os importantes.
+2f94|Os líderes das Orgs vão às cerimônias.
+2fc0|Não é lugar onde se entra à toa.
+3088|Pontos
+3094|anos
+3098|Líder
+30a4|Vice
+30b0|Dinheiro
+30b8|Grave
+30c0|Doente
+30c8|Recém-cas.
+30d0|Noivo
+30d8|Casado
+30e0|Levou fora
+30e8|De luto
+30f0|V
+30f4|D
+30f8|%2Venceu x
+3104|%2Perdeu x
+3110|%4Vit./Der.%2
+3120|%4Total V/D%2
+3130|%4Série de V%2
+3140|Vit.
+3148|%4Série de D%2
+3158|Der.
+3160|Nasc.
+3168|º%4
+3170|%2Iniciativa
+317c|Dedicação
+3184|Gentileza
+318c|Felicidade
+3194|Espada de Pete
+31a0|Punho de Ban
+31ac|Olho de Julius
+31bc|Namoro hoje
+31c8|Namoro amanhã
+31d4|Luta hoje
+31e0|Luta amanhã
+31ec|Trabalhando
+31f4|Treinando
+326c|」%a
+3fbc|%5Salvar
+3fcc|%5Opções
+3fdc|%5Guia do reino
+3fec|%5Subir nível
+3ffc|%5Atributos
+400c|%5Mapa do reino
+40a8| e_
+40ac|▼
+40b0|Sem reserva
+40bc|%2 casamento marcado
+40cc|Dia 10
+40d4|Dia 25
+40dc|Não foi possível reservar.
+40f4|Reservado!
+4120|(vaga 63)
+4130|(vaga 62)
+4140|(vaga 61)
+4150|(vaga 60)
+4160|(vaga 59)
+4170|(vaga 58)
+4180|Ramsara
+418c|Grimório
+4194|Manual de Luta
+41a0|Guia de Espada
+41ac|Ovo de Mago
+41bc|Ovo de Lutador
+41c8|Ovo de Espadachim
+41d4|Força Mental
+41e4|Força Muscular
+41f4|Mestre Veloz
+4208|Joia Wim
+4218|Gota de Cecilia
+422c|Amigo
+4234|Escama Dragão
+4240|Cocô de Imu
+424c|Aroma de Cecil
+425c|Licor Dragão
+4264|Chá de Imu
+426c|Caco Estelar
+4278|Livro escolar
+4280|Espada madeira
+4288|Ovo kai-do-mar
+4294|Bilhete 12
+42a0|Bilhete 11
+42ac|Bilhete 10
+42b8|Bilhete 9
+42c0|Bilhete 8
+42c8|Bilhete 7
+42d0|Bilhete 6
+42d8|Bilhete 5
+42e0|Bilhete 4
+42e8|Bilhete 3
+42f0|Bilhete 2
+42f8|Bilhete 1
+4300|Moeda de voto
+430c|Bala Dragão
+4320|Flor de Imu
+432c|Raiz de Imu
+4338|Nissy
+4344|Kaimy
+4350|Fruto de Chiai
+435c|Árvore de Imu
+4368|Mototo verm.
+4374|Kai
+437c|Chiai
+4384|Imu filhote
+438c|Ovo de Imu
+4398|Cesto de flores
+43a8|Nissy cru
+43b4|Kaimy cru
+43c0|Chiai cru
+43cc|Pote de coram
+43dc|Mototo
+43e4|Vela
+43f0|Muda de Imu
+43f8|Mototo cru
+4404|Kit de criar Kai
+4414|Semente Chiai
+4420|Demo
+443c|º
+44e8|Feliz Ano Novo!%a
+450c|º ano
+4510|Bom dia!%a
+4528|º dia. Manhã.
+4534|Este é ano de Copa DD.
+454c|Força no dia de hoje!
+4568|Dia de Bagwell
+457c|Final da Copa DD
+458c|Eleição da Org
+45a0|Dia da Estrela
+45a8|Feriado
+45b0|Início das aulas
+45bc|Dia do adulto
+45c8|Ano novo
+45d4|Hoje há despedida na sala do trono.
+45f8|Hoje, na sala do trono:
+460c|festa da vitória
+4614|festa de consolo
+461c|.
+462c|Hoje há a corrida de chiai das crianças.
+4654|Hoje:
+465c|.
+4664|Hoje é dia de luta.%a
+467c|Arena%a
+4688|Luta_
+468c|
+4694|Hoje há lutas na Arena Real.
+46b4|: dia de namoro!
+46c8| de_
+46cc| está muito mal.
+46e0|Do guarda_
+46ec|: velório.
+472c|: casamento.
+4768| teve_
+476c|, um(a)_
+4774|menino
+4778|menina
+477c|.
+4790| adoeceu.
+47a4| ficou sem tutor.
+47c0|O sacerdote_
+47c8| vai cuidar.
+47e4|Novo guarda:
+47f0| foi escolhido.
+4800|Hoje é a abertura da Copa DD.
+4830|Rainha Cecilia
+4840|Corra ao guichê da Colina Shizni.
+486c|Troca de prêmios só até hoje.%a
+4890|Prêmios no guichê da Colina Shizni.
+48bc|: apostas só até hoje.%a
+48e0|Compre no guichê da Colina Shizni.
+4908|: apostas abertas.%a
+4924|De hoje:_
+4930|:
+4938|,
+4940| foi campeão!%a
+4a1c|%sInscrição de amistosos%aDuplas sem ranking se inscrevem aqui.
+4a64|%s%s: você tem.%a%s
+4a7c|%sArquibancada%aNa luta, torça com o botão de ação.
+4ab8|%sLeitor%aDe frente para cima, aperte ação para ler o "Bilhete deixado".
+4b10|%sBilheteria%aCompre um bilhete por vez.
+4b54|%sAltar%aVire para %s e aperte ação para rezar (treina Espírito).
+4ba0|%sTermas%aTambém curam doenças.
+4bcc|%sÁrvore do descanso%aFicar aqui tira o estresse.
+4c08|%sPenhasco%aSubir e descer treina o Vigor.
+4c48|%sPraia%aAqui o treino rende mais que correr normal.
+4c8c|%sDepósito%aDe frente para cima, aperte ação para guardar ou tirar itens.
+4ce4|%sMural da Org%aDe frente para cima, aperte ação para ver o ranking e as fofocas da Org.
+4d5c|%sTabela de lutas%aDe frente para cima, aperte ação para ver.
+4dac|%sViveiro de imu%aVire para %s e use Pôr para plantar o imu.%aColher a árvore é igual.
+4e18|%sRefinaria%aVire para %s e use Pôr para colocar o mototo cru.%aPegar o vermelho é igual.
+4e84|%sCriadouro%aVire para %s e use Pôr para deixar o kit de kai.%aLevar o kai é igual.
+4ef4|%sHorta%aVire para %s e use Pôr para plantar a semente chiai.%aColher é igual.
+4f5c|%sBebedouro%aVire para %s e aperte ação para matar o cansaço.
+4f9c| (treino)
+4fb4|Espírito+Vigor
+4fcc|Vigor+Agilidade
+4fe0|Agilidade+Espír.
+4ff8|esquerda
+4ffc|baixo
+5000|direita
+5004|cima
+5008|%sTreino de %s%aVire para %s e use o botão de golpe para treinar bem.%a
+5058|: efeito.
+506c|Alivia estresse
+507c|+Espírito
+5090|+Vigor
+50a4|+Agilidade
+50b8|%sLoja de %s%a%s custa %d pii.%a%s:
+50ec|%sEsta é a escola.
+5100|%sEntrada de carga da feira.
+5118|%sReserva de casamentos.
+5134|%sMuseu Real%aVeja vários recordes.
+5170|%sNão dá para ir por aqui.
+518c|Se for líder,
+519c|Se for_
+51a4|%sAqui a Liga A das Orgs pega o cesto de flores de imu para a feira.
+51f0|%sAqui as crianças pegam chiai na corrida.
+522c|%sAqui se pega %s%s.
+5248|Rank B ou mais:
+525c|Rank C ou mais:
+5270|%sDevolução de %s.
+5284|%sIsto é: %s%a%s
+5298|Indefinido
+52a0|Só de comer fica forte...
+52c0|Treino de magia rende mais por muito tempo.
+52e8|Treino de luta rende mais por muito tempo.
+5314|Treino de espada rende mais por muito tempo.
+533c|Treino de magia rende mais por um bom tempo.
+5360|Treino de luta rende mais por um bom tempo.
+5384|Treino de espada rende mais por um bom tempo.
+53a8|Alivia um pouco o estresse e reforça o treino de Espírito por um tempo.
+53e8|Alivia um pouco o estresse e reforça o treino de Vigor por um tempo.
+5424|Alivia um pouco o estresse e reforça o treino de Agilidade por um tempo.
+5460|É um presente que agrada.
+5480|Com isto na luta, vitória certa?!
+54ac|Com isto na luta, a deusa da vitória talvez sorria...
+54e4|Com isto, o outro sexo...
+5504|Só de ter, chove paquera!
+552c|Tira todo o estresse.
+5548|Alivia um pouco o estresse.
+5564|Levado à escola, deixa a criança gentil.
+558c|Levado à escola, deixa a criança dedicada.
+55b4|Levado à escola, deixa a criança ativa.
+55e0|Vigor e energia sem fim!
+55f4|Comprova aposta de 100 pii no nº 12 da Arena Real.
+5634|Comprova aposta de 100 pii no nº 11 da Arena Real.
+5674|Comprova aposta de 100 pii no nº 10 da Arena Real.
+56b4|Comprova aposta de 100 pii no nº 9 da Arena Real.
+56f4|Comprova aposta de 100 pii no nº 8 da Arena Real.
+5734|Comprova aposta de 100 pii no nº 7 da Arena Real.
+5774|Comprova aposta de 100 pii no nº 6 da Arena Real.
+57b4|Comprova aposta de 100 pii no nº 5 da Arena Real.
+57f4|Comprova aposta de 100 pii no nº 4 da Arena Real.
+5834|Comprova aposta de 100 pii no nº 3 da Arena Real.
+5874|Comprova aposta de 100 pii no nº 2 da Arena Real.
+58b4|Comprova aposta de 100 pii no nº 1 da Arena Real.
+58f4|Usado na eleição do líder da Org, todo dia 30.
+5924|Tira todo o estresse e reforça Agilidade, Vigor e Espírito por muito tempo.
+597c|Reforça Agilidade, Vigor e Espírito por um tempo.
+59c4|Tira todo o estresse e reforça Agilidade, Vigor e Espírito por um tempo.
+5a1c|Reforça o treino de Espírito por um tempo.
+5a50|Reforça o treino de Vigor por um tempo.
+5a80|Reforça o treino de Agilidade por um tempo.
+5ab0|A Org da Guarda compra.
+5ad4|A Org Julius compra.
+5af8|A Org Ban compra.
+5b18|A Org Pete compra.
+5b3c|A Org da Guarda paga bem por isto.
+5b64|Cultivado em horta, criadouro ou refinaria, purifica.
+5b94|Vai da Guarda para a feira.
+5bb8|Vai da Org Julius para a feira.
+5be4|Vai da Org Ban para a feira.
+5c0c|Vai da Org Pete para a feira.
+5c38|Vai da Org Julius para a Org Pete.
+5c6c|Vai da Org Ban para a Org Julius.
+5ca0|Vai da Org Pete para a Org Ban.
+5cd0|Guardas podem torná-lo árvore no viveiro.
+5d08|A Org Julius faz mototo vermelho na refinaria.
+5d44|A Org Ban cria um kai no criadouro.
+5d78|A Org Pete faz chiai na horta.
+5f88|: parente
+6070|◎
+6074|cheio
+6088|World Neverland
+6164| acertou!!
+6174|「Toma_
+6184|!」
+618c|: golpe previsto!
+61ac|「O quê?! Escapou dessa!」
+61cc|Opa! Golpe duplo!

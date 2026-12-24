@@ -1,0 +1,30 @@
+# Menu
+@9f6000
+16 41 130 17 u|Menu
+16 58 290 42|Aperte SELECT para abrir o menu abaixo. Com o menu aberto o jogo fica em pausa e o tempo no reino não passa.
+22 166 72 12 c|Mapa do reino
+104 166 72 12 c|Subir nível
+188 166 62 12 c|Opções
+60 181 76 12 c|Atributos
+144 181 72 12 c|Guia do reino
+222 181 80 12 c|Salvar dados
+# Tela de atributos
+@9fa800
+18 40 190 17 u|Sobre a tela de atributos
+18 58 290 54|A tela de atributos é a mais importante para conhecer o seu personagem. Ela tem 5 páginas, e você troca de página com o direcional para a esquerda e a direita.
+207 164 37 11 c|Ei!
+# Dados básicos
+@9ff800
+15 40 140 16 u f=ece4b4|Básico e personalidade
+19 68 62 14 f=d8d0a8|Caráter
+9 87 150 40 f=d8d0a8|Barra p/ a direita: +|No meio: 0|Barra p/ a esquerda: -
+242 148 62 27 f=d8d0a8|Quadro de estado
+134 200 92 12 f=ece4b4|Barra de felicidade
+# Lutas
+@a04000
+17 40 100 16 u f=ece4b4|Sobre as lutas
+110 58 94 14 c f=d8d0a8|Lutas deste ano
+230 65 68 28 f=d8d0a8|Total até agora
+14 73 76 14 f=d8d0a8|Nível atual
+19 138 38 14 f=d8d0a8|Classe
+118 185 82 14 c f=d8d0a8|Golpes que tem

@@ -1,0 +1,86 @@
+# 83 festa da org
+@a6b800
+16 40 140 17 u|Festa da Org e eleição
+162 42 150 15|Dia 30, nas Orgs
+16 57 286 84|Neste dia se escolhe o líder do ano seguinte e se encerra o ano.|Na eleição, concorrem três pessoas da liga A. A quarta, que já vai cair para a classe B, fica de fora.
+# 84 votação
+@a70800
+16 40 100 17 u|Votação
+16 57 288 94|Cada Org faz a sua eleição.|Entre no ponto de retirada de itens de trabalho (classe D para baixo), pegue a moeda de voto e aperte o botão quadrado diante do candidato escolhido.|No fim da tarde a votação fecha, os membros se reúnem na Org e sai o resultado.
+# 85 classes e trabalho
+@a75800
+16 40 108 17 u|Classe e trabalho
+16 57 286 68|Pela liga de cada Org, os membros são divididos nas classes A a D.|A classe muda todo ano conforme os resultados. Quanto mais alta, mais bem pago é o trabalho que você pode fazer.
+# 86 trabalho da org pete
+@a7a800
+16 40 128 17 u f=ece4b4|Trabalho na Org Pete
+150 34 168 26 s f=d8d0a8|5. Entregue o chiai colhido|no ponto de entrega da Org.
+6 63 92 46 s f=d8d0a8|1. Pegue a muda|de chiai no ponto|de retirada|da Org.
+16 113 92 36 s f=d8d0a8|2. Plante a muda|na horta (botão|quadrado).
+42 159 122 24 s f=d8d0a8|3. Espere o chiai|crescer.
+124 175 112 35 s f=d8d0a8|4. Crescido, colha|com o botão|quadrado.
+216 74 84 35 s f=d8d0a8|Horta cansada|cresce mais|devagar.
+206 144 92 25 s f=d8d0a8|Chiai podre|não se colhe.
+# 87 trabalho da org pan
+@a7f000
+16 40 126 17 u f=ece4b4|Trabalho na Org Pan
+142 39 152 24 s f=d8d0a8|Pasto cansado: o kai|cresce mais devagar.
+6 57 114 45 s f=d8d0a8|2. Ponha o kit do kai|no pasto (botão|quadrado diante|do pasto).
+192 68 124 34 s f=d8d0a8|1. Pegue o kit de kai|no ponto de retirada|da Org.
+132 87 64 26 s f=d8d0a8|Kai derretido|não se colhe.
+24 154 92 25 s f=d8d0a8|3. Espere o kai|crescer.
+198 147 118 35 s f=d8d0a8|5. Entregue o kai|colhido no ponto|de entrega da Org.
+52 183 154 24 s f=d8d0a8|4. Kai crescido: colha com|o botão quadrado.
+# 88 trabalho da org julius
+@a84000
+16 40 138 17 u f=ece4b4|Trabalho na Org Julius
+188 45 128 34 s f=d8d0a8|5. Entregue o motoge|vermelho no ponto de|entrega da Org.
+91 56 92 34 s f=d8d0a8|Motoge quebrado|não se colhe.
+6 64 82 46 s f=d8d0a8|1. Pegue o|motoge cru no|ponto de|retirada.
+208 88 102 34 s f=d8d0a8|Placa cansada|transforma mais|devagar.
+6 145 84 56 s f=d8d0a8|2. Ponha na|placa (botão|quadrado|diante dela).
+194 147 122 35 s f=d8d0a8|4. Ficou vermelho?|Colha com o botão|quadrado.
+96 192 150 13 s f=d8d0a8|3. Espere o motoge mudar.
+# 89 classe C
+@a89000
+16 40 108 17 u|Classe C
+16 57 282 70|O trabalho é levar cargas às outras Orgs.|Entre no ponto de retirada de subprodutos da sua Org, pegue o rousou, o motoge ou o pote de koram e leve até a entrega da Org seguinte.
+16 134 168 60|De Pete para Pan (rousou)|De Pan para Julius (motoge)|De Julius para Pete (koram)
+190 128 128 13|Para a próxima Org
+234 143 84 14|Rousou
+234 161 84 14|Motoge
+234 179 84 14|Pote de koram
+# 90 classe B
+@a8e000
+16 40 108 17 u|Classe B
+16 57 282 62|O trabalho é abastecer o mercado.|Entre no ponto de retirada de produtos da sua Org, pegue o chiai, o kaimy ou o nisshi crus e leve até a entrega do mercado.
+188 120 100 14|Para o mercado
+208 141 100 14|Chiai cru
+208 161 100 14|Kaimy cru
+208 182 100 14|Nisshi cru
+# 91 vice-líder
+@a93000
+16 40 140 17 u|Trabalho do vice-líder
+16 57 284 78|É o trabalho de quem está na liga A, menos o líder.|Ele abastece o mercado com a madeira de imu, cultivada na Org da Guarda.|No ponto de retirada da Guarda, pegue o cesto de flores de imu com a madeira e entregue no mercado.
+188 145 100 14|Para o mercado
+200 167 110 14|Cesto de imu
+# 92 líder
+@a98000
+16 40 110 17 u|Trabalho do líder
+16 57 296 90|Pegue o ovo de imu na Org da Guarda, leve ao local de trabalho da sua Org e ponha na horta ou no pasto. Quando virar um filhote de imu, recolha-o e leve à Guarda.|As hortas e pastos perdem força com o uso e demoram mais a render, mas voltam ao normal quando se cria um filhote de imu.
+196 147 114 13|Criação de imu
+196 165 100 13|Filhote de imu
+196 185 100 13|Ovo de imu
+# 93 treino e nível
+@a9d000
+16 40 130 17 u|Treino e subir nível
+16 57 286 74|A experiência de velocidade, vigor e espírito aumenta com treino.|A barra de experiência, no pé da tela, pisca a moldura quando você ganha pontos.|Ela vai até 999 e não passa disso.
+16 148 288 64|Treino básico|   Com o botão de treino, ali mesmo.|Correr|   Correndo você também treina.
+# 94 treino nas orgs
+@aa2000
+16 40 100 17 u|Treino na Org
+16 57 290 56|Dá para treinar nos aparelhos de cada Org, que rendem mais experiência.|* Os aparelhos das outras Orgs também podem ser usados.
+16 124 250 13|Efeito dos aparelhos de cada Org
+20 141 82 42|Org Pete|Org Pan|Org Julius
+104 141 68 42|Espada|Luta|Magia
+176 141 140 42|Veloc. + espírito|Vigor + veloc.|Espírito + vigor
