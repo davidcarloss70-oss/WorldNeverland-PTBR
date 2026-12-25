@@ -1,0 +1,25 @@
+0|narrador|Já faz vinte anos que lidero a Org de espada.
+7|narrador|Ban e Julius também, é claro,
+11|narrador|pois, com o apoio do rei, nós três reunimos cada escola numa Org.
+17|narrador|Eu gosto do trabalho que faço hoje,
+23|narrador|mas Ban e Julius claramente querem fugir do cargo de líder.
+29|narrador|Vê-se muito bem que Julius quer dedicar todo o tempo ao estudo da magia.
+37|narrador|Para alguém com tanto talento, é compreensível.
+43|narrador|O caso de Ban é um pouco diferente.
+47|narrador|Ele não desgosta de estar à frente dos outros,
+51|narrador|mas detesta sentar a uma mesa.
+55|narrador|«Sem ação não há resultado»
+58|narrador|é a teoria dele.
+61|narrador|Ele tem razão,
+63|narrador|mas é pena que ignore que, planejando,
+67|narrador|se consegue um resultado melhor.
+69|narrador|Vendo com frieza, nós três
+74|narrador|alcançamos um nível nas artes marciais
+76|narrador|que ninguém antes atingiu.
+79|narrador|Temos também a responsabilidade de ter criado as Orgs.
+84|narrador|Para guiar as pessoas,
+86|narrador|devemos dar tudo de nós. Com a consciência de que cuidamos de gente e a levamos mais alto,
+94|narrador|o cargo de líder
+100|narrador|não seria um peso. Quanto a mim,
+106|narrador|não me incomodo com ele. Reunir as pessoas e passar a elas a minha técnica
+112|narrador|também me faz crescer. É o que penso.

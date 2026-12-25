@@ -1,0 +1,39 @@
+0|moca|Ora, Edge, quanto tempo! Não tenho te visto na biblioteca. O que houve?
+7|menino|Acho que vou te contar em segredo. Sabe que há uma caverna atrás do templo, não sabe?
+16|moca|Aquela onde os sacerdotes dizem que não se pode entrar? A caverna Karne?
+23|moca|O que tem ela? Não me diga que entrou!
+28|menino|Entrei. Aquela dos sacerdotes cabeçudos, presos a velhas histórias sem lógica:
+36|menino|«Ham! Na caverna Karne habita um deus.
+40|menino|Recebendo o poder do santuário sagrado, o mundo se encheu de paz.
+46|menino|Aproximar-se é rebaixar os deuses,
+50|menino|é profanar esta terra, purificada pelo fundador do império!» E blá-blá-blá. Aquela.
+61|moca|E deu para entrar assim tão fácil?
+64|menino|Deu! Não havia ninguém, entrei direto.
+70|menino|E sabe o que tinha no fundo da caverna que eles tanto veneram?
+78|moca|Estátuas dos deuses? Tesouros?
+82|moca|Não tinha um dragão louco de guarda, como nas histórias de heróis?
+88|moca|Ou uma princesa adormecida?
+91|menino|Não caçoa, Meen. Não tinha nada disso.
+96|menino|Lá havia uma sala enorme.
+100|moca|Sala? Como era a sala?
+106|moca|Do mesmo estilo das nossas?
+108|moca|E o chão?
+110|moca|Como a porta abria?
+112|moca|Tinha luz? E depois...
+115|menino|E-espera aí!
+116|menino|Eu só dei uma entradinha.
+119|menino|Preciso ir mais fundo e investigar com tempo
+122|menino|para saber ao certo.
+124|menino|Mas acho que são ruínas de muito, muito tempo atrás.
+128|menino|É a sensação que tenho.
+131|moca|Cientificamente, dá curiosidade,
+134|moca|mas não pode, entrar na caverna Karne! Um livro daqui diz que os deuses esconderam lá suas asas, e que, se alguém que não seja deus as tocar, elas espalharão fogo!
+147|menino|É, mas é história velha, igual às falas dos sacerdotes. E nem sabemos se o que há lá são as asas dos deuses.
+159|moca|Sim, acho que nem tudo é verdade,
+165|moca|mas, se for, que medo!
+172|menino|Decidi: vou voltar à caverna Karne.
+175|moca|Se algo acontecer, ninguém vai dar ouvidos a um menor como você, Edge.
+180|menino|Ih, só porque você já pode virar adulta quando quiser,
+184|menino|não banque a irmã mais velha.
+188|moca|Da próxima vez, me leva junto.
+191|menino|Tá bom, Meen. Eu queria descobrir mais coisas antes, para te fazer uma surpresa.

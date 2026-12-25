@@ -1,0 +1,25 @@
+0|guerreiro|A luta é fortíssima contra a magia, mas fraquíssima contra a espada.
+8|guerreiro|Isso está decidido desde os tempos das lendas.
+14|guerreiro|Só que eu confio que encaro até a esgrima de Pete de igual para igual.
+20|guerreiro|Porque treinei feito louco.
+24|guerreiro|Quem treina deixa de ter ponto fraco.
+27|guerreiro|É isso mesmo. Mas, para mim e para o pessoal da minha Org, claro, Julius é outra história. A magia dele está em outro nível,
+42|guerreiro|por mais treinado que eu, da luta, esteja. Não é à toa que dizem que ele é o deus da magia em pessoa.
+56|guerreiro|Já o tal Nora, que chamam de melhor mago depois de Julius, é um mago qualquer, um inútil que só serve para falar.
+70|guerreiro|Não é páreo para mim!
+73|guerreiro|Sublinhem isto: o único que eu reconheço é Julius.
+81|guerreiro|Só Julius. Coitado: não tem a quem ensinar os segredos da magia que está quase alcançando.
+96|guerreiro|E se nós, os Três Heróis, lutássemos com um noram? Eu confio que venceria. A base do combate deles é a luta.
+109|guerreiro|De todos que já praticaram luta, ninguém com o meu talento treinou tanto quanto eu. Por isso eu venço. Não perco.
+125|guerreiro|Há, há, há, há!
+127|guerreiro|Mas, e se fosse contra um dragão? Até eu não sei se venceria.
+140|guerreiro|Lutar com o povo dragão, que viveu a lendária era das trevas e foi o protagonista contra as tropas de Angelos... é falta de respeito pensar nisso?
+152|guerreiro|É blasfêmia contra os deuses e os Shizni? Eu não acho.
+160|guerreiro|Não são os Shizni que dizem: humanos, sejam fortes?
+165|guerreiro|Nem noram, nem dragão:
+171|guerreiro|até onde pode chegar um simples humano como eu?
+178|guerreiro|Que assunto fascinante!
+183|guerreiro|Lutadores da minha Org,
+186|guerreiro|treinem até o limite!
+189|guerreiro|Essa é a vontade dos Shizni.
+191|guerreiro|E é a minha ordem!

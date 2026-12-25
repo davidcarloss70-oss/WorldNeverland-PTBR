@@ -1,0 +1,54 @@
+0|guerreiro|Pete, o santo da espada; Ban, o rei da luta; e Julius, o mago que diziam ser o deus da magia em pessoa.
+10|guerreiro|O país onde nasceram e viveram os chamados Três Heróis: o reino de Olerud.
+17|guerreiro|Não é à toa: todo mundo aqui é muito bem treinado.
+23|guerreiro|Mas por que treinar é importante? Ninguém sabe a verdade.
+30|guerreiro|Bom, é natural.
+38|guerreiro|Até onde iria a força dos Três Heróis?
+41|guerreiro|Eu queria lutar a sério com eles,
+44|guerreiro|mas é pedir demais.
+47|guerreiro|Morreram todos.
+49|guerreiro|Principalmente com Pete, o santo da espada,
+51|guerreiro|que também era altíssimo em magia e luta.
+55|guerreiro|Com ele eu queria ter lutado.
+57|guerreiro|Será que eram mesmo humanos?
+60|guerreiro|Ou seres parecidos comigo?
+66|guerreiro|Não há como saber.
+68|guerreiro|Mas não creio que um simples humano chegue àquele nível.
+72|guerreiro|Por falar nisso,
+76|guerreiro|todos andam dizendo que o dragão está furioso.
+79|guerreiro|«Eu acalmo ele»,
+81|guerreiro|disse um sujeito.
+83|guerreiro|Impossível.
+85|guerreiro|O dragão daqui, se não me engano, é da linhagem de Amos.
+90|guerreiro|Os de Amos eram dragões mansos, de grande perseverança,
+95|guerreiro|foi o que ouvi dos anciãos.
+98|guerreiro|Época de cio? O que será?
+101|guerreiro|Só vendo para saber.
+103|guerreiro|Já chegou esse tempo?
+106|guerreiro|Um dragão no cio...
+109|guerreiro|Pelo que ouvi, não era só mais tarde?
+114|guerreiro|Ah, fazer o quê.
+118|guerreiro|Parece que vai ter de ser eu.
+120|guerreiro|Falando em dragão,
+124|guerreiro|o povo daqui ainda não caiu
+126|guerreiro|no encanto da Gota de Dragão,
+128|guerreiro|pelo jeito.
+130|guerreiro|Em muitos países, a Gota de Dragão
+132|guerreiro|é detestada
+134|guerreiro|como fonte de desgraça.
+136|guerreiro|Não saber o valor de uma coisa dessas
+138|guerreiro|talvez seja felicidade.
+141|guerreiro|A Gota de Dragão...
+143|guerreiro|é tentadora, sim,
+145|guerreiro|mas
+147|guerreiro|não acho que uma coisa dessas
+149|guerreiro|torne a vida mais alegre. Eu quero conhecer o mundo,
+154|guerreiro|só isso. Ei,
+158|guerreiro|basta ter braço, coragem, e viver bastante.
+164|guerreiro|Há, há! Claro, sem um rosto bonito como o meu não dá para rodar o mundo.
+170|guerreiro|Opa! Juntando tudo isso, é hora de botar o pé na estrada.
+175|guerreiro|Andar por vários países e lugares, ver muita coisa, conhecer muita gente.
+183|guerreiro|Aí a gente começa a entender as coisas.
+188|guerreiro|E no fim, só dá para contar com o próprio braço.
+193|guerreiro|Não esqueça de ter ânimo.
+196|guerreiro|Há, há, há, há!

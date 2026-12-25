@@ -1,0 +1,19 @@
+0|narrador|Sempre digo ao pessoal da Org de espada:
+5|narrador|vivam com cortesia e o coração tranquilo.
+10|narrador|Gastar tudo apenas em melhorar o corpo e a técnica, como o pessoal da Org de Ban, é tolice.
+18|narrador|É a união, em alto nível, do corpo e do espírito que tira o máximo da nossa capacidade.
+24|narrador|Pois é. Hoje o assunto era o nosso trabalho.
+33|narrador|Nós, da Org de espada, cultivamos chiai e colhemos o fruto e o rousou, que são as folhas.
+43|narrador|O fruto vai para o mercado, para alimento, e o rousou vai para a Org de luta, para criar o kai.
+51|narrador|O fruto do chiai, colhido por nós; o kaimy, produzido pela Org de luta; e o nisshi, feito pela Org de magia:
+64|narrador|graças a eles, o povo de Olerud não passa fome e pode dedicar cada dia a se aprimorar.
+74|narrador|O vigor, a fertilidade e a constância deles merecem o nome de dádiva dos deuses.
+84|narrador|Conta-se que o rei Carby recebeu o chiai de Shizni, filho dos deuses, e que o kai é criado desde a antiguidade.
+98|narrador|A produção de nisshi parece ter começado no tempo do império.
+105|narrador|Cultivar chiai não é muito difícil.
+109|narrador|Basta plantar a semente em terra forte para colher.
+116|narrador|Mas a força da terra é importante.
+120|narrador|Em terra cansada, o chiai não cresce depressa.
+125|narrador|É um trabalho feito junto com a natureza.
+130|narrador|Espero que todos se dediquem a cada dia,
+135|narrador|sem esquecer a gratidão.

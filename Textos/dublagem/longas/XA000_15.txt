@@ -1,0 +1,19 @@
+0|narrador|Creio que não deixar o treino diário e manter o espírito sereno é o que desperta a nossa força e os talentos adormecidos.
+14|narrador|Para nós, espadachins, a capacidade mais necessária é a velocidade.
+19|narrador|Claro, o corpo e o espírito também, mas, afiando a técnica e o movimento, o poder da espada cresce com certeza.
+30|narrador|Em geral, a espada leva vantagem sobre a luta e desvantagem contra a magia.
+38|narrador|Contra a luta, movendo-se antes que o adversário use toda a força, conduz-se o combate.
+48|narrador|Mas, contra a magia, é raro o instante em que o espadachim aproveita a velocidade.
+56|narrador|Na nossa Org, talvez só eu e Chipper
+61|narrador|consigamos saltar até o peito de um mago e enfrentá-lo.
+65|narrador|A Chipper, meu braço direito e discípulo mais forte,
+72|narrador|quero confiar a Org quando eu me for.
+76|narrador|Ele tem talento e coração para isso.
+79|narrador|Antes que minha firmeza decaia, vou lhe ensinar tudo o que puder.
+87|narrador|Será também um alicerce para o futuro do país. Daqueles dias sombrios,
+97|narrador|em que éramos subjugados pelos monstros de outro mundo, homens, dragões e outros seres de fato se recuperaram
+108|narrador|e chegaram a uma era de estabilidade. Mas isso também afrouxou os corações,
+116|narrador|e as pessoas quase esqueceram de pensar a sério na vida. Ser nessa época que nós três surgimos quase juntos será acaso?
+130|narrador|Não consigo deixar de ver aí um plano dos deuses. Estarei pensando demais?
+138|narrador|Aliás, Ban vive me dizendo: você pensa demais.
+147|narrador|O que posso fazer? É o meu jeito.
