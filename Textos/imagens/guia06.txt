@@ -66,7 +66,7 @@
 # 104 arenas
 @ad3800
 16 40 60 17 u|Arenas
-16 57 292 132|O reino tem 4 arenas para os torneios.|Na Arena Real acontecem a Copa DD e a Copa Rainha Cecília; nas arenas Pete, Pan e Julius, as ligas das Orgs.|As datas e os lutadores de cada liga aparecem na placa em frente à arena.|As chaves da Copa DD e da Copa Rainha Cecília, e o perfil dos lutadores, podem ser vistos no guichê de apostas da colina Shizuni.
+16 57 292 132|O reino tem 4 arenas para os torneios.|Na Arena Real acontecem a Copa DD e a Copa Rainha Cecília; nas arenas Pete, Ban e Julius, as ligas das Orgs.|As datas e os lutadores de cada liga aparecem na placa em frente à arena.|As chaves da Copa DD e da Copa Rainha Cecília, e o perfil dos lutadores, podem ser vistos no guichê de apostas da colina Shizuni.
 # 105 sobre as lutas
 @ad8800
 16 40 110 17 u|Como lutar

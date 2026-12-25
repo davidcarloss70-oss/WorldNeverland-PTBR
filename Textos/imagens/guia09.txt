@@ -34,8 +34,8 @@
 16 122 280 44|E você pode comprar quantos bilhetes quiser, em quantos lutadores quiser. Combinando bem, a chance de acertar aumenta.
 # 149 punho de pan
 @bb0800
-16 40 150 17 u|O que é o Punho de Pan?
-16 58 236 58|Punho de Pan, Olho de Julius e Espada de Pete são três características que fazem ganhar mais experiência de luta, magia e espada, nessa ordem.
+16 40 150 17 u|O que é o Punho de Ban?
+16 58 236 58|Punho de Ban, Olho de Julius e Espada de Pete são três características que fazem ganhar mais experiência de luta, magia e espada, nessa ordem.
 16 122 280 56|Elas são herdadas dos pais, mas a criança pode nascer com uma que os pais não têm, ou sem uma que eles têm.
 # 150 mudança divertida
 @bb5800
@@ -71,7 +71,7 @@
 @bc9000
 16 40 190 17 u|O que os filhos herdam?
 16 57 290 56|Primeiro, o talento em velocidade, vigor e espírito. Quanto maior o talento, menos experiência é preciso para subir de nível.
-16 112 290 42|Também passam dos pais características como o Punho de Pan, a personalidade e a felicidade.
+16 112 290 42|Também passam dos pais características como o Punho de Ban, a personalidade e a felicidade.
 # 155 kai do mar
 @bce000
 16 40 140 17 u|O que é o kai do mar?

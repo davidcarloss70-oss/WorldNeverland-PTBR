@@ -20,7 +20,7 @@
 | Imagem | SHA-256 |
 |---|---|
 | Original | `806f057e76a0313361dac4010805a947a1b5988d8e1e3bee429bc8160042c5cf` |
-| Traduzida | `71f111b596ac7222d298504af93b702fc74e4415e410d5850540fceee8fb4657` |
+| Traduzida | `e7184b107c94cf17346689c4b7c7916019098d3f0761046257201ada56ea6987` |
 
 O repositório não inclui o jogo: é preciso ter o seu próprio disco.
 
@@ -32,7 +32,7 @@ O repositório não inclui o jogo: é preciso ter o seu próprio disco.
 - O poema que rola na abertura (`Textos/abertura.txt`).
 - Balões de fala e as palavras dos recordes e rankings (abreviadas para caber).
 - Botões do menu inicial (Novo, Seguir, Migrar, Duelo) e os rótulos desenhados das telas de atributos, lutas, família e Guia.
-- Dublagem em português das histórias curtas (35 falas), com as vozes do Windows: textos em `Textos/dublagem`, geradas por `Ferramentas/vozes.py`. As histórias longas continuam em japonês.
+- Dublagem em português do poema da abertura e das histórias curtas (35 falas), com as vozes do Windows: textos em `Textos/dublagem`, geradas por `Ferramentas/vozes.py`. As histórias longas continuam em japonês.
 
 ## Ainda em japonês
 

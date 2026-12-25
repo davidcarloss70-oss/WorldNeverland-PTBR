@@ -23,7 +23,7 @@
 206 144 92 25 s f=d8d0a8|Chiai podre|não se colhe.
 # 87 trabalho da org pan
 @a7f000
-16 40 126 17 u f=ece4b4|Trabalho na Org Pan
+16 40 126 17 u f=ece4b4|Trabalho na Org Ban
 142 39 152 24 s f=d8d0a8|Pasto cansado: o kai|cresce mais devagar.
 6 57 114 45 s f=d8d0a8|2. Ponha o kit do kai|no pasto (botão|quadrado diante|do pasto).
 192 68 124 34 s f=d8d0a8|1. Pegue o kit de kai|no ponto de retirada|da Org.
@@ -45,7 +45,7 @@
 @a89000
 16 40 108 17 u|Classe C
 16 57 282 70|O trabalho é levar cargas às outras Orgs.|Entre no ponto de retirada de subprodutos da sua Org, pegue o rousou, o motoge ou o pote de koram e leve até a entrega da Org seguinte.
-16 134 168 60|De Pete para Pan (rousou)|De Pan para Julius (motoge)|De Julius para Pete (koram)
+16 134 168 60|De Pete para Ban (rousou)|De Ban para Julius (motoge)|De Julius para Pete (koram)
 190 128 128 13|Para a próxima Org
 234 143 84 14|Rousou
 234 161 84 14|Motoge
@@ -81,6 +81,6 @@
 16 40 100 17 u|Treino na Org
 16 57 290 56|Dá para treinar nos aparelhos de cada Org, que rendem mais experiência.|* Os aparelhos das outras Orgs também podem ser usados.
 16 124 250 13|Efeito dos aparelhos de cada Org
-20 141 82 42|Org Pete|Org Pan|Org Julius
+20 141 82 42|Org Pete|Org Ban|Org Julius
 104 141 68 42|Espada|Luta|Magia
 176 141 140 42|Veloc. + espírito|Vigor + veloc.|Espírito + vigor

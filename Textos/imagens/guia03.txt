@@ -29,7 +29,7 @@
 130 50 40 12 c|Guarda
 112 63 76 22 c|Capitão e|11 guardas
 24 96 80 22 c|Org Pete|(espada)
-120 96 66 22 c|Org Pan|(luta)
+120 96 66 22 c|Org Ban|(luta)
 204 96 84 22 c|Org Julius|(magia)
 22 120 82 83 c|Líder|3 vices|(classe A ou +)|Classe B (4)|Classe C (6)|Classe D (6)|Sem classe
 115 120 74 83 c|Líder|3 vices|(A ou +)|Classe B (4)|Classe C (6)|Classe D (6)|Sem classe
@@ -37,16 +37,16 @@
 # 67 org pete
 @a1d000
 16 40 90 17 u|Org Pete
-16 57 270 108|O nome da Org vem de um dos três heróis, o santo da espada Rosalie So Pete.|A esgrima é o centro de suas artes marciais.|Ela cultiva a planta chiai (parecida com um nabo), dividida em fruto e folhas (rousou). O fruto vai para o mercado, e o rousou vai para a Org Pan, como ração do kai.
+16 57 270 108|O nome da Org vem de um dos três heróis, o santo da espada Rosalie So Pete.|A esgrima é o centro de suas artes marciais.|Ela cultiva a planta chiai (parecida com um nabo), dividida em fruto e folhas (rousou). O fruto vai para o mercado, e o rousou vai para a Org Ban, como ração do kai.
 # 68 org pan
 @a22000
-16 40 90 17 u|Org Pan
-16 57 216 136|O nome vem de um dos três heróis, o rei da luta Pan Pannaku.|Para ela, a luta corporal é a maior das artes.|Cria o kai, um animal em forma de gosma (um tipo de gado). O kai dá carne (kaimy) e chifre (motoge).|O kaimy vai para o mercado, e o motoge vai para a Org Julius, onde vira nisshi.
+16 40 90 17 u|Org Ban
+16 57 216 136|O nome vem de um dos três heróis, o rei da luta Ban Bannaku.|Para ela, a luta corporal é a maior das artes.|Cria o kai, um animal em forma de gosma (um tipo de gado). O kai dá carne (kaimy) e chifre (motoge).|O kaimy vai para o mercado, e o motoge vai para a Org Julius, onde vira nisshi.
 # 69 org julius
 @a27000
 16 40 100 17 u|Org Julius
 16 57 276 44|O nome vem de um dos três heróis, o mago Geran Wa Julius.|A magia é para ela a suprema forma de lutar.
-16 108 276 72|Usando o motoge vindo da Org Pan, ela retira a casca (koram) e refina o nisshi que fica no centro.|O koram vai para a Org Pete como adubo do chiai.
+16 108 276 72|Usando o motoge vindo da Org Ban, ela retira a casca (koram) e refina o nisshi que fica no centro.|O koram vai para a Org Pete como adubo do chiai.
 # 70 circulação
 @a2c000
 16 40 130 17 u|Para onde vai a produção

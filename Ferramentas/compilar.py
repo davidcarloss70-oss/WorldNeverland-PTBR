@@ -171,11 +171,22 @@ def traducoes():
     porjp = {}
     for arq in sorted((RAIZ / 'Textos').glob('*.txt')):
         for linha in arq.read_text(encoding='utf-8').splitlines():
-            if '|' in linha:
+            if '|' in linha and not linha.startswith('='):
                 o, pt = linha.split('|', 1)
                 jp = TEXTOS[int(o, 16)][0]
                 porjp[jp] = espacos(jp, pt)
     return porjp
+
+
+def excecoes():
+    """'=ENDERECO|texto': vale só para aquele endereço (a mesma palavra japonesa em outro uso)."""
+    porend = {}
+    for arq in sorted((RAIZ / 'Textos').glob('*.txt')):
+        for linha in arq.read_text(encoding='utf-8').splitlines():
+            if linha.startswith('='):
+                o, pt = linha[1:].split('|', 1)
+                porend[int(o, 16)] = espacos(TEXTOS[int(o, 16)][0], pt)
+    return porend
 
 
 def pendentes(porjp):
@@ -636,8 +647,10 @@ def compilar():
         return i + BASE
 
     dois = {o for o, v in feitos.items() if any(funcao(u) in SEM_GANCHO for u in v[2])}
-    dic = montar_dicionario([porjp[v[0]] for o, v in feitos.items() if o not in dois])
-    bruto = {o: (codificar2(porjp[v[0]], mapa) if o in dois else codificar(porjp[v[0]], mapa, dic)) + b'\0\0'
+    pt = {o: porjp[v[0]] for o, v in feitos.items()}
+    pt.update(excecoes())
+    dic = montar_dicionario([pt[o] for o, v in feitos.items() if o not in dois])
+    bruto = {o: (codificar2(pt[o], mapa) if o in dois else codificar(pt[o], mapa, dic)) + b'\0\0'
              for o, v in feitos.items()}
 
     # espaco liberado pelos textos japoneses
@@ -708,7 +721,9 @@ def compilar():
         for u in cods:
             struct.pack_into('<H', exe, u, (BASE + novo) & 0xFFFF)
 
-    nomes.aplicar(exe, gd, BASE, mapa, BASE + reservar(512))
+    latina = BASE + reservar(512)
+    nomes.aplicar(exe, gd, BASE, mapa, latina)
+    nomes.desenho_direto(exe, BASE, latina, BASE + reservar(512), BASE + reservar(24))
     print('telas traduzidas', imagens.aplicar(gd))
     abertura.aplicar(gd)
     rotulos.aplicar(gd)

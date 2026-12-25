@@ -8,13 +8,13 @@
 10 68 42 9 c s b f=eeeac4|Ant. posto
 16 90 45 9 c s b f=eeeac4|Praia Pass
 170 88 45 9 c s b f=eeeac4|Arena Real
-217 78 24 18 c s b f=eeeac4|Org|Pan
+217 78 24 18 c s b f=eeeac4|Org|Ban
 251 85 38 18 c s b f=eeeac4|Org|Julius
 176 104 39 18 c s b f=eeeac4|Mercado|Calpin
 263 110 28 18 c s b f=eeeac4|Org|Pete
 31 126 36 10 c s b f=eeeac4|Miral
 50 148 52 9 c s b f=eeeac4|Zona Pass
-268 148 32 18 c s b f=eeeac4|Arena|Pan
+268 148 32 18 c s b f=eeeac4|Arena|Ban
 76 165 49 9 c s b f=eeeac4|Praça Haru
 96 181 58 9 c s b f=eeeac4|Zona Calpin
 128 198 50 9 c s b f=eeeac4|Zona porto

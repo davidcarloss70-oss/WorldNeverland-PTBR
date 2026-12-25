@@ -65,6 +65,6 @@
 146 182 100 17 u|Arena Pete
 # 142 org pan
 @b8e800
-16 40 82 17 u|Org Pan
-220 114 90 17 u|Arena Pan
+16 40 82 17 u|Org Ban
+220 114 90 17 u|Arena Ban
 208 165 108 40 s|Dia 1: ano novo|Dia 30: eleição|do líder

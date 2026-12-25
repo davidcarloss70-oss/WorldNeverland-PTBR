@@ -195,3 +195,9 @@ dc1e8|Vamos?
 de804|？？
 de80c|, do canto: escolha %4Ataque%2 e %4Defesa%2
 de83c|, do canto: está bom assim?
+=dbd08|.
+=dc140|.
+=dc144|.
+=dc148|.
+=dc0c8|
+=dc0d0|

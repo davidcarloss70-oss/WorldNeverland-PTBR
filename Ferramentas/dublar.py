@@ -26,6 +26,23 @@ def edc(dados):
     return v
 
 
+def decodificar(setores):
+    """Setores XA (2352 bytes) -> amostras."""
+    saida, h1, h2 = [], 0, 0
+    for s in setores:
+        for g in range(24, 24 + 18 * 128, 128):
+            for u in range(8):
+                p = s[g + 4 + u]
+                desloca, (f0, f1) = p & 15, FILTROS[min(p >> 4, 3)]
+                for j in range(28):
+                    n = s[g + 16 + j * 4 + u // 2] >> 4 * (u & 1) & 15
+                    n = (n - 16 if n & 8 else n) << 12
+                    v = max(-32768, min(32767, (n >> desloca) + ((h1 * f0 + h2 * f1 + 32) >> 6)))
+                    saida.append(v)
+                    h1, h2 = v, h1
+    return saida
+
+
 def ler_voz(caminho):
     """WAV mono de 16 bits -> amostras a 18900 Hz, com o volume ajustado."""
     w = wave.open(str(caminho), 'rb')

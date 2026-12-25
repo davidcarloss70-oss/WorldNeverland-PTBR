@@ -261,7 +261,7 @@ def aplicar(exe, gd, base, mapa, tabela):
         if ch in mapa and not ch.isdigit():
             latina[2 * c:2 * c + 2] = mapa[ch].encode('cp932')
     exe[tabela - base:tabela - base + 512] = latina
-    for lui in (0x800431F4, 0x80043320):     # código -> texto e texto -> código
+    for lui in (0x800431F4,):     # só código -> texto: 0x80043320 desenha e usa a lista da fonte
         hi, lo = struct.unpack_from('<II', exe, lui - base)
         assert hi >> 16 & 0xFC00 == 0x3C00 and hi & 0xFFFF == 0x800E and lo & 0xFFFF == 3428
         struct.pack_into('<H', exe, lui - base, (tabela + 0x8000) >> 16)
@@ -292,3 +292,33 @@ def aplicar(exe, gd, base, mapa, tabela):
                 px, py = 256 + 8 * (c % 16) + x, 8 * (c // 16) + y
                 p, s = dados + py * 192 + px // 2, 4 * (px & 1)
                 gd[p] = gd[p] & ~(15 << s) & 255 | v << s
+
+
+def desenho_direto(exe, base, latina, glifos, rotina):
+    """Duas listas (moradores da casa e afins) desenham o nome código a código, como se fosse glifo.
+
+    `rotina` troca o código pelo glifo da letra latina e segue para o desenho (0x80041cbc).
+    `glifos`: 512 bytes livres para a tabela código -> glifo.
+    """
+    lista = bytes(exe[CONVERSAO - base:])
+    posicao = {}
+    for i in range(len(lista) // 2):
+        par = lista[2 * i:2 * i + 2]
+        if not par[0]:
+            break
+        posicao.setdefault(par, i)
+    for c in range(256):
+        par = bytes(exe[latina - base + 2 * c:latina - base + 2 * c + 2])
+        novo = par != lista[2 * c:2 * c + 2]
+        struct.pack_into('<H', exe, glifos - base + 2 * c, posicao[par] if novo else c)
+    hi, lo = (glifos + 0x8000) >> 16, glifos & 0xFFFF
+    codigo = [0x3C010000 | hi,              # lui  at, hi(glifos)
+              0x00061040,                   # sll  v0, a2, 1
+              0x00220821,                   # addu at, at, v0
+              0x94260000 | lo,              # lhu  a2, lo(at)
+              0x08000000 | (0x80041CBC >> 2 & 0x3FFFFFF),    # j desenho
+              0]
+    struct.pack_into('<6I', exe, rotina - base, *codigo)
+    for chamada in (0x8004B094, 0x8004B2CC):
+        assert struct.unpack_from('<I', exe, chamada - base)[0] == 0x0C000000 | (0x80041CBC >> 2 & 0x3FFFFFF)
+        struct.pack_into('<I', exe, chamada - base, 0x0C000000 | (rotina >> 2 & 0x3FFFFFF))
